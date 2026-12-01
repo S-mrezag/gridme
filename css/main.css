@@ -1230,10 +1230,209 @@ html[dir="rtl"] .hero-cta-box {
 }
 
 /* ==========================================================================
+   OPEN SOURCE, ZIP BANNER & COMMUNITY SUPPORT
+   ========================================================================== */
+.oss-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 600;
+  color: #00d4ff;
+  border: 1px solid #0b6e87;
+  background: rgba(0, 212, 255, 0.08);
+  padding: 2px 8px;
+  border-radius: 3px;
+}
+
+.zip-download-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 18px 22px;
+  margin-bottom: 20px;
+  background: var(--bg);
+  border: 1px solid var(--green-border);
+  --chamfer-color: var(--green-border);
+}
+
+.zip-banner-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.zip-banner-title {
+  font-size: 15.5px;
+  font-weight: 600;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.zip-banner-sub {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.zip-meta-tag {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  padding: 2px 7px;
+  border: 1px solid var(--green-border);
+  background: var(--green-dim);
+  color: var(--green);
+}
+
+.community-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 18px;
+}
+
+.oss-card {
+  background: var(--bg);
+  border: 1px solid var(--line-gray);
+  --chamfer-color: var(--line-gray);
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.oss-pillars {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  border-top: 1px solid var(--line-soft);
+  border-bottom: 1px solid var(--line-soft);
+  padding: 14px 0;
+}
+
+.oss-pillar-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.oss-pillar-item strong {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--green);
+}
+
+.oss-pillar-item span {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.community-support-card {
+  background:
+    radial-gradient(circle at 92% 14%, rgba(0, 212, 255, 0.06), transparent 55%),
+    var(--bg);
+  border: 1px solid #0b6e87;
+  --chamfer-color: #0b6e87;
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.community-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  color: #00d4ff;
+  text-transform: uppercase;
+  letter-spacing: 0.9px;
+}
+
+.community-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border-top: 1px solid var(--line-soft);
+  border-bottom: 1px solid var(--line-soft);
+  padding: 14px 0;
+  font-size: 13px;
+  color: var(--text-soft);
+}
+
+.community-list-item {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.community-list-dot {
+  width: 6px;
+  height: 6px;
+  background: #00d4ff;
+  flex-shrink: 0;
+}
+
+.community-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.github-star-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 40px;
+  padding: 0 18px;
+  background: rgba(0, 212, 255, 0.12);
+  border: 1px solid #0b6e87;
+  --chamfer-color: #0b6e87;
+  color: #a8efff;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background 0.2s var(--ease-smooth), border-color 0.2s, box-shadow 0.2s;
+}
+
+.github-star-btn:hover {
+  background: rgba(0, 212, 255, 0.22);
+  border-color: #00d4ff;
+  --chamfer-color: #00d4ff;
+  color: #ffffff;
+}
+
+.footer-github-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border: 1px solid #0b6e87;
+  background: rgba(0, 212, 255, 0.08);
+  color: #a8efff !important;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.footer-github-link:hover {
+  border-color: #00d4ff;
+  color: #ffffff !important;
+}
+
+/* ==========================================================================
    RESPONSIVE BREAKPOINTS
    ========================================================================== */
 @media (max-width: 1040px) {
-  .hero-header-grid {
+  .hero-header-grid,
+  .community-grid {
     grid-template-columns: 1fr;
     gap: 20px;
   }
@@ -1277,7 +1476,8 @@ html[dir="rtl"] .hero-cta-box {
   .bento-6, .bento-4, .bento-8 {
     grid-column: span 12;
   }
-  .workflow-grid {
+  .workflow-grid,
+  .oss-pillars {
     grid-template-columns: 1fr;
   }
   .compare-stage {

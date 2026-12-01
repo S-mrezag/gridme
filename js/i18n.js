@@ -5,18 +5,21 @@
 (function () {
   var TRANSLATIONS = {
     en: {
+      "nav.badge": "Free · Open Source",
       "nav.features": "Features",
       "nav.liveDemo": "Live Demo",
       "nav.workflow": "Workflow",
       "nav.install": "Install",
+      "nav.support": "Open Source",
       "nav.faq": "FAQ",
-      "nav.download": "Download GridMe",
+      "nav.download": "Download ZIP",
 
-      "hero.kicker": "Adobe Illustrator CEP Extension · com.salahaid.gridme",
+      "hero.kicker": "Free & Open-Source Adobe Illustrator CEP Extension",
+      "hero.ossBadge": "100% Free · Open Source",
       "hero.title": 'Precision <span class="accent">Logo Construction</span> Inside Illustrator.',
-      "hero.sub": "Select any vector mark in Adobe Illustrator and generate clean construction grids, circumcircle-verified arc geometry, Bezier anchors & handles, clearspace rules, and dimension specs on a non-destructive artboard.",
-      "hero.ctaPrimary": "Download GridMe Free",
-      "hero.ctaSecondary": "Installation Guide",
+      "hero.sub": "Completely free and open source. Select any vector mark in Adobe Illustrator and generate clean construction grids, circumcircle-verified arc geometry, Bezier anchors & handles, clearspace rules, and dimension specs on a non-destructive artboard.",
+      "hero.ctaPrimary": "Download ZIP (with Install Guide)",
+      "hero.ctaSecondary": "Package Info & Setup",
 
       "sim.sampleMark": "Sample Mark:",
 
@@ -68,7 +71,11 @@
 
       "inst.eyebrow": "Installation & Compatibility",
       "inst.title": "Install the GridMe CEP Extension",
-      "inst.sub": "Drop the GridMe bundle folder into your Adobe CEP extensions directory, enable unsigned debug mode if needed, and launch from Window > Extensions.",
+      "inst.sub": "Download the ZIP bundle below (includes the complete GridMe/ folder and INSTALL.md), copy it into your Adobe CEP extensions directory, and open from Window > Extensions.",
+      "inst.zipTitle": "GridMe-Illustrator-CEP.zip",
+      "inst.zipOss": "Free & Open Source",
+      "inst.zipSub": "Direct archive containing the full CEP extension folder, source scripts, and Windows/macOS INSTALL.md guide. Refresh anytime via scripts/build-zip.py.",
+      "inst.zipBtn": "Download ZIP Package",
       "inst.win1Head": "1. Copy the GridMe folder to Adobe CEP Extensions",
       "inst.win1Text": "Place the entire GridMe directory (containing CSXS/manifest.xml) into the system or user CEP folder:",
       "inst.win2Head": "2. Enable PlayerDebugMode (for unsigned local installs)",
@@ -84,6 +91,31 @@
       "inst.treeTitle": "Extension Bundle Structure",
       "inst.treeSub": "Verified directory layout from the GridMe CEP folder:",
 
+      "oss.eyebrow": "Open Source & Community",
+      "oss.title": "100% Free, Inspectable & Open Source",
+      "oss.sub": "GridMe ships as unencrypted, readable source files for Adobe Illustrator—no subscriptions, no telemetry, and no locked pro tiers.",
+      "oss.cardBadge": "Open Source Extension",
+      "oss.cardTitle": "Built Openly for Brand & Logo Designers",
+      "oss.cardDesc": "Every geometry calculation—from circumcircle arc detection to Clearspace 1X ratios—lives in plain ExtendScript and browser JS. Inspect, customize, or package your own presets directly from the source folder.",
+      "oss.p1Title": "Zero Paywalls",
+      "oss.p1Desc": "All 8 modules unlocked out of the box",
+      "oss.p2Title": "Inspectable Code",
+      "oss.p2Desc": "Plain ES3 ExtendScript & CEP UI",
+      "oss.p3Title": "Offline Ready",
+      "oss.p3Desc": "Runs locally inside Illustrator",
+      "oss.repoBtn": "View GitHub Repository",
+      "oss.zipBtn": "Download Source ZIP",
+
+      "comm.kicker": "Community Support",
+      "comm.title": "Help Grow GridMe With the Design Community",
+      "comm.desc": "GridMe is built for designers and shared freely with the community. If it speeds up your logo grid presentations, the best way to support the project is by starring the GitHub repo, sharing it with fellow designers, or suggesting new presets and improvements.",
+      "comm.item1": "Star the GitHub repository to help other designers discover it",
+      "comm.item2": "Share GridMe with brand designers, studios, and students",
+      "comm.item3": "Report bugs, compatibility notes, or feature ideas on GitHub",
+      "comm.starBtn": "Star on GitHub",
+      "comm.feedbackBtn": "Share Feedback & Ideas",
+      "comm.footerFeedback": "Feedback & Ideas",
+
       "faq.eyebrow": "Documentation & FAQ",
       "faq.title": "Frequently Asked Questions",
       "faq.q1": "Which Adobe Illustrator versions are supported?",
@@ -96,25 +128,30 @@
       "faq.a4": "Yes. makeDocColor() automatically checks doc.documentColorSpace and converts your picked hex/RGB colors to CMYK percentages when working in print CMYK documents.",
       "faq.q5": "Why isn't GridMe appearing under Window > Extensions?",
       "faq.a5": "Ensure the folder inside extensions/ contains CSXS/manifest.xml directly at GridMe/CSXS/manifest.xml (not nested twice), and enable PlayerDebugMode = 1 for your Illustrator CSXS version (CSXS.9–CSXS.12) before restarting Illustrator.",
+      "faq.q6": "Is GridMe really free and open source?",
+      "faq.a6": "Yes—GridMe Free is 100% free and open source with all 8 modules unlocked, no account required, and readable ExtendScript/CEP source included in the ZIP download. You can support the project by starring the GitHub repository, sharing it with other designers, or submitting feedback.",
 
       "modal.title": "GridMe Free CEP Extension Package",
-      "modal.desc": "Package the sibling GridMe/ directory directly into your Adobe CEP extensions folder. No external installer or cloud sign-in required.",
+      "modal.desc": "Download GridMe-Illustrator-CEP.zip containing the complete GridMe/ extension folder and INSTALL.md guide—no installer or account required.",
       "modal.close": "Close",
-      "modal.goInstall": "Open Install Instructions"
+      "modal.goInstall": "Install Guide"
     },
     ar: {
+      "nav.badge": "مجاني · مفتوح المصدر",
       "nav.features": "المميزات",
       "nav.liveDemo": "التجربة الحية",
       "nav.workflow": "آلية العمل",
       "nav.install": "التثبيت",
+      "nav.support": "المصدر المفتوح",
       "nav.faq": "الأسئلة الشائعة",
-      "nav.download": "تحميل GridMe",
+      "nav.download": "تحميل ZIP",
 
-      "hero.kicker": "إضافة Adobe Illustrator CEP · com.salahaid.gridme",
+      "hero.kicker": "إضافة Adobe Illustrator CEP مجانية ومفتوحة المصدر",
+      "hero.ossBadge": "مجاني 100% · مفتوح المصدر",
       "hero.title": 'محرك <span class="accent">بناء الشعارات الهندسية</span> بدقة داخل إليستريتور.',
-      "hero.sub": "حدّد أي شعار متجهي في Adobe Illustrator وأنشئ فوراً خطوط الشبكة البنائية، والدوائر الهندسية الحقيقية، ونقاط الارتكاز ومقابض بيزييه، ومساحات الأمان والأبعاد على لوحة عمل غير مدمرة.",
-      "hero.ctaPrimary": "تحميل GridMe مجاناً",
-      "hero.ctaSecondary": "دليل التثبيت",
+      "hero.sub": "مجاني ومفتوح المصدر بالكامل. حدّد أي شعار متجهي في Adobe Illustrator وأنشئ فوراً خطوط الشبكة البنائية، والدوائر الهندسية الحقيقية، ونقاط الارتكاز ومقابض بيزييه، ومساحات الأمان والأبعاد على لوحة عمل غير مدمرة.",
+      "hero.ctaPrimary": "تحميل ملف ZIP (مع دليل التثبيت)",
+      "hero.ctaSecondary": "تفاصيل الحزمة والإعداد",
 
       "sim.sampleMark": "نموذج الشعار:",
 
@@ -166,7 +203,11 @@
 
       "inst.eyebrow": "التثبيت والتوافق",
       "inst.title": "تثبيت إضافة GridMe CEP",
-      "inst.sub": "انسخ مجلد الإضافة GridMe إلى مسار إضافات Adobe CEP، وفعّل وضع التصحيح للإضافات المحلية عند الحاجة، ثم افتحها من قائمة Window > Extensions.",
+      "inst.sub": "حمّل ملف الحزمة المضغوط أدناه (يتضمن مجلد GridMe/ بالكامل وملف INSTALL.md)، ثم انسخه إلى مجلد إضافات Adobe CEP وافتحه من Window > Extensions.",
+      "inst.zipTitle": "GridMe-Illustrator-CEP.zip",
+      "inst.zipOss": "مجاني ومفتوح المصدر",
+      "inst.zipSub": "أرشيف مباشر يحتوي على مجلد الإضافة بالكامل، والملفات المصدرية، ودليل INSTALL.md لويندوز وماك. يمكن تحديث الحزمة في أي وقت عبر scripts/build-zip.py.",
+      "inst.zipBtn": "تحميل حزمة ZIP",
       "inst.win1Head": "1. انسخ مجلد GridMe إلى مسار إضافات CEP",
       "inst.win1Text": "ضع مجلد GridMe بالكامل (الذي يحتوي على CSXS/manifest.xml) في أحد المسارين التاليين:",
       "inst.win2Head": "2. تفعيل PlayerDebugMode (للتثبيت المحلي غير الموقّع)",
@@ -182,6 +223,31 @@
       "inst.treeTitle": "بنية حزمة الإضافة",
       "inst.treeSub": "الهيكلة الفعلية للملفات داخل مجلد GridMe:",
 
+      "oss.eyebrow": "المصدر المفتوح والمجتمع",
+      "oss.title": "مجاني 100%، قابل للفحص، ومفتوح المصدر",
+      "oss.sub": "يأتي GridMe بملفات مصدرية واضحة وغير مشفرة لبرنامج Adobe Illustrator — بدون اشتراكات، بدون تتبع، وبدون ميزات مدفوعة مقفلة.",
+      "oss.cardBadge": "إضافة مفتوحة المصدر",
+      "oss.cardTitle": "مبني بشفافية لمصممي الشعارات والهويات",
+      "oss.cardDesc": "كل الحسابات الهندسية — من اكتشاف الدوائر الحقيقية إلى نسب مساحة الأمان 1X — مكتوبة بكود ExtendScript و JavaScript مقروء بالكامل لتفحصه وتخصصه كما تشاء.",
+      "oss.p1Title": "بدون أي قيود",
+      "oss.p1Desc": "جميع الوحدات الثماني متاحة مجاناً",
+      "oss.p2Title": "كود قابل للفحص",
+      "oss.p2Desc": "ملفات ExtendScript و CEP واضحة",
+      "oss.p3Title": "يعمل محلياً",
+      "oss.p3Desc": "يعمل مباشرة داخل إليستريتور بدون اتصال",
+      "oss.repoBtn": "استعراض مستودع GitHub",
+      "oss.zipBtn": "تحميل الكود المصدري ZIP",
+
+      "comm.kicker": "دعم المجتمع",
+      "comm.title": "ساهم في نشر GridMe بين مجتمع المصممين",
+      "comm.desc": "إضافة GridMe مبنية للمصممين ومتاحة مجاناً للجميع. إذا ساعدتك في تسريع تجهيز عروض الشعارات والشبكات الهندسية، فأفضل دعم للمشروع هو وضع نجمة لمستودع GitHub، ومشاركتها مع زملائك المصممين، أو إرسال ملاحظاتك وأفكارك.",
+      "comm.item1": "ضع نجمة (Star) على مستودع GitHub ليسهل على المصممين اكتشافه",
+      "comm.item2": "شارك GridMe مع مصممي الهويات البصرية والاستوديوهات والطلاب",
+      "comm.item3": "أبلغ عن الأخطاء أو اقترح قوالب وميزات جديدة عبر GitHub",
+      "comm.starBtn": "نجمة على GitHub",
+      "comm.feedbackBtn": "مشاركة الملاحظات والأفكار",
+      "comm.footerFeedback": "الملاحظات والأفكار",
+
       "faq.eyebrow": "التوثيق والأسئلة الشائعة",
       "faq.title": "الأسئلة المتكررة",
       "faq.q1": "ما هي إصدارات Adobe Illustrator المدعومة؟",
@@ -194,11 +260,13 @@
       "faq.a4": "نعم. تتحقق الدالة makeDocColor() تلقائياً من نظام ألوان المستند وتحول قيم الألوان إلى CMYK عند العمل على ملفات الطباعة.",
       "faq.q5": "لماذا لا تظهر الإضافة في قائمة Window > Extensions؟",
       "faq.a5": "تأكد من وجود ملف CSXS/manifest.xml مباشرة داخل GridMe/CSXS/manifest.xml (بدون مجلد مكرر)، وتأكد من تفعيل PlayerDebugMode = 1 لإصدار CSXS الخاص بنسختك.",
+      "faq.q6": "هل إضافة GridMe مجانية ومفتوحة المصدر بالفعل؟",
+      "faq.a6": "نعم — إضافة GridMe مجانية 100% ومفتوحة المصدر مع فتح جميع الوحدات الثماني دون حساب أو اشتراك، وبكود مصدري مقروء داخل ملف ZIP. يمكنك دعم المشروع بوضع نجمة على مستودع GitHub أو مشاركته مع المصممين أو إرسال اقتراحاتك.",
 
       "modal.title": "حزمة إضافة GridMe المجانية (CEP)",
-      "modal.desc": "انسخ مجلد GridMe/ الموجود بجانب هذا الموقع مباشرة إلى مجلد إضافات Adobe CEP دون الحاجة لأي برنامج تثبيت خارجي.",
+      "modal.desc": "حمّل ملف GridMe-Illustrator-CEP.zip الذي يحتوي على مجلد GridMe/ بالكامل ودليل التثبيت INSTALL.md دون الحاجة لأي برنامج تثبيت خارجي.",
       "modal.close": "إغلاق",
-      "modal.goInstall": "عرض خطوات التثبيت"
+      "modal.goInstall": "دليل التثبيت"
     }
   };
 

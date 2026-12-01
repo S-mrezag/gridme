@@ -20,7 +20,7 @@
     <div class="container nav-inner">
       <a href="#top" class="nav-brand">
         <img src="assets/logo.png" alt="GRIDME" class="nav-logo" />
-        <span class="nav-badge ltr-force">Free · v1.0</span>
+        <span class="nav-badge ltr-force" data-i18n="nav.badge">Free · Open Source</span>
       </a>
 
       <nav class="nav-links" id="navLinks" aria-label="Primary">
@@ -28,6 +28,7 @@
         <a href="#live-demo" class="nav-link" data-i18n="nav.liveDemo">Live Demo</a>
         <a href="#workflow" class="nav-link" data-i18n="nav.workflow">Workflow</a>
         <a href="#install" class="nav-link" data-i18n="nav.install">Install</a>
+        <a href="#open-source" class="nav-link" data-i18n="nav.support">Open Source</a>
         <a href="#faq" class="nav-link" data-i18n="nav.faq">FAQ</a>
       </nav>
 
@@ -36,7 +37,7 @@
           <button type="button" class="lang-btn active" data-lang="en">EN</button>
           <button type="button" class="lang-btn" data-lang="ar">AR</button>
         </div>
-        <button type="button" class="btn-primary chamfer-sm" id="navDownloadBtn" data-i18n="nav.download">Download GridMe</button>
+        <a href="downloads/GridMe-Illustrator-CEP.zip" download="GridMe-Illustrator-CEP.zip" class="btn-primary chamfer-sm" data-zip-link data-i18n="nav.download">Download ZIP</a>
         <button type="button" class="nav-mobile-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <line x1="3" y1="6" x2="21" y2="6" />
@@ -54,26 +55,29 @@
       <div class="container">
         <div class="hero-header-grid">
           <div>
-            <div class="hero-kicker">
-              <span class="kicker-dot"></span>
-              <span data-i18n="hero.kicker">Adobe Illustrator CEP Extension · com.salahaid.gridme</span>
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 18px;">
+              <div class="hero-kicker" style="margin-bottom: 0;">
+                <span class="kicker-dot"></span>
+                <span data-i18n="hero.kicker">Free &amp; Open-Source Adobe Illustrator CEP Extension</span>
+              </div>
+              <span class="oss-pill ltr-force" data-i18n="hero.ossBadge">100% Free · Open Source</span>
             </div>
             <h1 class="hero-title" data-i18n-html="hero.title">
               Precision <span class="accent">Logo Construction</span> Inside Illustrator.
             </h1>
             <p class="hero-sub" data-i18n="hero.sub">
-              Select any vector mark in Adobe Illustrator and generate clean construction grids, circumcircle-verified arc geometry, Bezier anchors &amp; handles, clearspace rules, and dimension specs on a non-destructive artboard.
+              Completely free and open source. Select any vector mark in Adobe Illustrator and generate clean construction grids, circumcircle-verified arc geometry, Bezier anchors &amp; handles, clearspace rules, and dimension specs on a non-destructive artboard.
             </p>
           </div>
 
           <div class="hero-cta-box">
             <div class="hero-cta-row">
-              <button type="button" class="btn-primary chamfer-sm hero-btn-lg" id="heroDownloadBtn" data-i18n="hero.ctaPrimary">Download GridMe Free</button>
-              <a href="#install" class="btn-secondary chamfer-sm hero-btn-lg" data-i18n="hero.ctaSecondary">Installation Guide</a>
+              <a href="downloads/GridMe-Illustrator-CEP.zip" download="GridMe-Illustrator-CEP.zip" class="btn-primary chamfer-sm hero-btn-lg" data-zip-link data-i18n="hero.ctaPrimary">Download ZIP (with Install Guide)</a>
+              <button type="button" class="btn-secondary chamfer-sm hero-btn-lg" id="heroDownloadBtn" data-i18n="hero.ctaSecondary">Package Info &amp; Setup</button>
             </div>
             <div class="hero-specs-strip ltr-force">
+              <span><strong>License:</strong> Free &amp; Open Source</span>
               <span><strong>Host:</strong> ILST 19.0+</span>
-              <span><strong>Runtime:</strong> CSXS 9.0</span>
               <span><strong>Build:</strong> v1.0.0 Beta</span>
             </div>
           </div>
@@ -1072,8 +1076,25 @@
           <span class="section-eyebrow" data-i18n="inst.eyebrow">Installation &amp; Compatibility</span>
           <h2 class="section-title" data-i18n="inst.title">Install the GridMe CEP Extension</h2>
           <p class="section-sub" data-i18n="inst.sub">
-            Drop the GridMe bundle folder into your Adobe CEP extensions directory, enable unsigned debug mode if needed, and launch from Window &gt; Extensions.
+            Download the ZIP bundle below (includes the complete GridMe/ folder and INSTALL.md), copy it into your Adobe CEP extensions directory, and open from Window &gt; Extensions.
           </p>
+        </div>
+
+        <!-- DIRECT ZIP DOWNLOAD BANNER -->
+        <div class="zip-download-banner chamfer-box">
+          <div class="zip-banner-info">
+            <div class="zip-banner-title">
+              <span data-i18n="inst.zipTitle">GridMe-Illustrator-CEP.zip</span>
+              <span class="zip-meta-tag ltr-force">GridMe/ + INSTALL.md</span>
+              <span class="oss-pill ltr-force" data-i18n="inst.zipOss">Free &amp; Open Source</span>
+            </div>
+            <div class="zip-banner-sub" data-i18n="inst.zipSub">
+              Direct archive containing the full CEP extension folder, source scripts, and Windows/macOS INSTALL.md guide. Refresh anytime via scripts/build-zip.py.
+            </div>
+          </div>
+          <a href="downloads/GridMe-Illustrator-CEP.zip" download="GridMe-Illustrator-CEP.zip" class="btn-primary chamfer-sm hero-btn-lg" data-zip-link data-i18n="inst.zipBtn">
+            Download ZIP Package
+          </a>
         </div>
 
         <div class="install-grid">
@@ -1191,6 +1212,96 @@
       </div>
     </section>
 
+    <!-- 7.5 OPEN SOURCE & COMMUNITY SUPPORT -->
+    <section class="section" id="open-source">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="oss.eyebrow">Open Source &amp; Community</span>
+          <h2 class="section-title" data-i18n="oss.title">100% Free, Inspectable &amp; Open Source</h2>
+          <p class="section-sub" data-i18n="oss.sub">
+            GridMe ships as unencrypted, readable source files for Adobe Illustrator—no subscriptions, no telemetry, and no locked pro tiers.
+          </p>
+        </div>
+
+        <div class="community-grid">
+          <!-- Open Source Card -->
+          <article class="oss-card chamfer-box">
+            <div>
+              <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 14px;">
+                <span class="oss-pill ltr-force" data-i18n="oss.cardBadge">Open Source Extension</span>
+                <span class="mono" style="font-size: 11px; color: var(--muted);">index.html · main.js · hostscript.jsx</span>
+              </div>
+              <h3 style="font-size: 20px; font-weight: 600; margin-bottom: 10px;" data-i18n="oss.cardTitle">Built Openly for Brand &amp; Logo Designers</h3>
+              <p style="font-size: 14px; color: var(--muted); line-height: 1.65;" data-i18n="oss.cardDesc">
+                Every geometry calculation—from circumcircle arc detection to Clearspace 1X ratios—lives in plain ExtendScript and browser JS. Inspect, customize, or package your own presets directly from the source folder.
+              </p>
+            </div>
+
+            <div class="oss-pillars">
+              <div class="oss-pillar-item">
+                <strong data-i18n="oss.p1Title">Zero Paywalls</strong>
+                <span data-i18n="oss.p1Desc">All 8 modules unlocked out of the box</span>
+              </div>
+              <div class="oss-pillar-item">
+                <strong data-i18n="oss.p2Title">Inspectable Code</strong>
+                <span data-i18n="oss.p2Desc">Plain ES3 ExtendScript &amp; CEP UI</span>
+              </div>
+              <div class="oss-pillar-item">
+                <strong data-i18n="oss.p3Title">Offline Ready</strong>
+                <span data-i18n="oss.p3Desc">Runs locally inside Illustrator</span>
+              </div>
+            </div>
+
+            <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+              <a href="https://github.com/mrezag/gridme" target="_blank" rel="noopener noreferrer" class="btn-secondary chamfer-sm" data-repo-link data-i18n="oss.repoBtn">View GitHub Repository</a>
+              <a href="downloads/GridMe-Illustrator-CEP.zip" download="GridMe-Illustrator-CEP.zip" class="btn-primary chamfer-sm" data-zip-link data-i18n="oss.zipBtn">Download Source ZIP</a>
+            </div>
+          </article>
+
+          <!-- Community Support Card -->
+          <aside class="community-support-card chamfer-box">
+            <div>
+              <div class="community-kicker" style="margin-bottom: 12px;">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                </svg>
+                <span data-i18n="comm.kicker">Community Support</span>
+              </div>
+              <h3 style="font-size: 20px; font-weight: 600; margin-bottom: 10px;" data-i18n="comm.title">Help Grow GridMe With the Design Community</h3>
+              <p style="font-size: 14px; color: var(--text-soft); line-height: 1.65;" data-i18n="comm.desc">
+                GridMe is built for designers and shared freely with the community. If it speeds up your logo grid presentations, the best way to support the project is by starring the GitHub repo, sharing it with fellow designers, or suggesting new presets and improvements.
+              </p>
+            </div>
+
+            <div class="community-list">
+              <div class="community-list-item">
+                <span class="community-list-dot"></span>
+                <span data-i18n="comm.item1">Star the GitHub repository to help other designers discover it</span>
+              </div>
+              <div class="community-list-item">
+                <span class="community-list-dot"></span>
+                <span data-i18n="comm.item2">Share GridMe with brand designers, studios, and students</span>
+              </div>
+              <div class="community-list-item">
+                <span class="community-list-dot"></span>
+                <span data-i18n="comm.item3">Report bugs, compatibility notes, or feature ideas on GitHub</span>
+              </div>
+            </div>
+
+            <div class="community-actions">
+              <a href="https://github.com/mrezag/gridme" target="_blank" rel="noopener noreferrer" class="github-star-btn chamfer-sm" data-repo-link>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                </svg>
+                <span data-i18n="comm.starBtn">Star on GitHub</span>
+              </a>
+              <a href="https://github.com/mrezag/gridme/issues" target="_blank" rel="noopener noreferrer" class="btn-secondary chamfer-sm" data-issues-link data-i18n="comm.feedbackBtn">Share Feedback &amp; Ideas</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
     <!-- 8. FAQ & FOOTER -->
     <section class="section" id="faq">
       <div class="container">
@@ -1259,6 +1370,18 @@
               </div>
             </div>
           </div>
+
+          <div class="faq-item chamfer-sm">
+            <button type="button" class="faq-q">
+              <span data-i18n="faq.q6">Is GridMe really free and open source?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-a">
+              <div class="faq-a-inner" data-i18n="faq.a6">
+                Yes—GridMe Free is 100% free and open source with all 8 modules unlocked, no account required, and readable ExtendScript/CEP source included in the ZIP download. You can support the project by starring the GitHub repository, sharing it with other designers, or submitting feedback.
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -1268,13 +1391,12 @@
     <div class="container footer-inner">
       <div class="footer-meta">
         <img src="assets/logo.png" alt="GRIDME" style="height: 16px; width: auto;" />
-        <span class="ltr-force">© 2026 mrezag · GridMe Free v1.0 Beta · Bundle v1.0.0 (com.salahaid.gridme)</span>
+        <span class="ltr-force">© 2026 mrezag · GridMe Free &amp; Open Source · v1.0.0 (com.salahaid.gridme)</span>
       </div>
       <div class="footer-links">
-        <a href="#live-demo" data-i18n="nav.liveDemo">Live Demo</a>
-        <a href="#features" data-i18n="nav.features">Features</a>
-        <a href="#install" data-i18n="nav.install">Install</a>
-        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+        <a href="downloads/GridMe-Illustrator-CEP.zip" download="GridMe-Illustrator-CEP.zip" data-zip-link data-i18n="nav.download">Download ZIP</a>
+        <a href="https://github.com/mrezag/gridme/issues" target="_blank" rel="noopener noreferrer" data-issues-link data-i18n="comm.footerFeedback">Feedback &amp; Ideas</a>
+        <a href="https://github.com/mrezag/gridme" target="_blank" rel="noopener noreferrer" class="footer-github-link chamfer-sm" data-repo-link data-i18n="comm.starBtn">Star on GitHub</a>
       </div>
     </div>
   </footer>
@@ -1315,18 +1437,20 @@
         Package the sibling GridMe/ directory directly into your Adobe CEP extensions folder. No external installer or cloud sign-in required.
       </p>
       <div class="modal-checklist ltr-force">
-        <div><span>ExtensionBundleId</span><span>com.salahaid.gridme</span></div>
-        <div><span>Version</span><span>1.0.0 (v1.0 Beta)</span></div>
+        <div><span>Archive</span><span>GridMe-Illustrator-CEP.zip</span></div>
+        <div><span>Includes</span><span>GridMe/ + INSTALL.md</span></div>
+        <div><span>License</span><span>100% Free &amp; Open Source</span></div>
         <div><span>Illustrator Support</span><span>CC 2015 – 2026+ [19.0, 99.9]</span></div>
-        <div><span>Core Script</span><span>jsx/hostscript.jsx (ES3)</span></div>
       </div>
       <div style="display: flex; gap: 10px; justify-content: flex-end; flex-wrap: wrap;">
         <button type="button" class="btn-secondary chamfer-sm" id="modalCloseSecondary" data-i18n="modal.close">Close</button>
-        <a href="#install" class="btn-primary chamfer-sm" id="modalGoInstall" data-i18n="modal.goInstall">Open Install Instructions</a>
+        <a href="#install" class="btn-secondary chamfer-sm" id="modalGoInstall" data-i18n="modal.goInstall">Install Guide</a>
+        <a href="downloads/GridMe-Illustrator-CEP.zip" download="GridMe-Illustrator-CEP.zip" class="btn-primary chamfer-sm" data-zip-link data-i18n="inst.zipBtn">Download ZIP Package</a>
       </div>
     </div>
   </div>
 
+  <script src="js/config.js"></script>
   <script src="js/i18n.js"></script>
   <script src="js/simulator.js"></script>
   <script src="js/showcase.js"></script>

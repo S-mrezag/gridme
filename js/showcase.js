@@ -313,6 +313,24 @@
     });
   });
 
+  var cfg = window.GRIDME_CONFIG || {};
+  if (cfg.REPO_URL) {
+    document.querySelectorAll("[data-repo-link]").forEach(function (a) {
+      a.setAttribute("href", cfg.REPO_URL);
+    });
+  }
+  if (cfg.ISSUES_URL) {
+    document.querySelectorAll("[data-issues-link]").forEach(function (a) {
+      a.setAttribute("href", cfg.ISSUES_URL);
+    });
+  }
+  if (cfg.ZIP_URL) {
+    document.querySelectorAll("[data-zip-link]").forEach(function (a) {
+      a.setAttribute("href", cfg.ZIP_URL);
+      if (cfg.ZIP_FILENAME) a.setAttribute("download", cfg.ZIP_FILENAME);
+    });
+  }
+
   var downloadModal = document.getElementById("downloadModal");
   var openModal = function () { if (downloadModal) downloadModal.classList.add("is-open"); };
   var closeModal = function () { if (downloadModal) downloadModal.classList.remove("is-open"); };
