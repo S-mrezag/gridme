@@ -1,0 +1,113 @@
+/* ==========================================================================
+   GridMe Design System Tokens
+   Extracted directly from GridMe CEP Extension (css/style.css)
+   Combined with technical blueprint structure
+   ========================================================================== */
+
+:root {
+  /* Core Architectural Surfaces */
+  --bg: #181a1c;
+  --bg-deep: #0e1012;
+  --bg-elevated: #141618;
+  --bg-tabbar: #131517;
+  --bg-card: #16181b;
+  --bg-hover: rgba(255, 255, 255, 0.035);
+
+  /* Structural Borders */
+  --line-gray: #3a3d42;
+  --line-soft: #2b2e33;
+  --line-faint: rgba(255, 255, 255, 0.06);
+
+  /* Brand & Status Accents */
+  --green: #00ff79;
+  --green-mint: #00ffb0;
+  --green-border: #0e7a46;
+  --green-dim: rgba(0, 255, 121, 0.11);
+  --green-glow: rgba(0, 255, 121, 0.22);
+
+  --text: #f2f4f7;
+  --text-soft: #c5c9d1;
+  --muted: #8a8f98;
+  --danger: #ff5c6c;
+
+  /* 8 Per-Module Theme Colors */
+  --mod-anchor: #00ff79;
+  --mod-anchor-border: #0e7a46;
+  --mod-handle: #00d4ff;
+  --mod-handle-border: #0b6e87;
+  --mod-grid: #a855f7;
+  --mod-grid-border: #642d99;
+  --mod-circle: #ffb703;
+  --mod-circle-border: #8f6805;
+  --mod-logo: #ff4d6d;
+  --mod-logo-border: #8f283b;
+  --mod-bg: #3d7eff;
+  --mod-bg-border: #20499c;
+  --mod-clearspace: #14b8a6;
+  --mod-clearspace-border: #0d6e63;
+  --mod-dimensions: #f472b6;
+  --mod-dimensions-border: #8a3562;
+
+  /* Typography */
+  --font-sans: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-arabic: "IBM Plex Sans Arabic", "Inter", "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", "Fira Code", ui-monospace, monospace;
+
+  /* Motion & Layout */
+  --ease-smooth: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --container-max: 1240px;
+  --nav-h: 64px;
+}
+
+/* Signature Top-Right 45° Chamfered Corner */
+.chamfer-box {
+  position: relative;
+  clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 0 100%);
+}
+
+.chamfer-box::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 10px;
+  height: 10px;
+  background: linear-gradient(
+    to top right,
+    transparent calc(50% - 0.85px),
+    var(--chamfer-color, var(--line-gray)) calc(50% - 0.85px),
+    var(--chamfer-color, var(--line-gray)) calc(50% + 0.85px),
+    transparent calc(50% + 0.85px)
+  );
+  pointer-events: none;
+  z-index: 25;
+}
+
+.chamfer-sm {
+  position: relative;
+  clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 0 100%);
+}
+
+.chamfer-sm::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 8px;
+  height: 8px;
+  background: linear-gradient(
+    to top right,
+    transparent calc(50% - 0.8px),
+    var(--chamfer-color, var(--line-gray)) calc(50% - 0.8px),
+    var(--chamfer-color, var(--line-gray)) calc(50% + 0.8px),
+    transparent calc(50% + 0.8px)
+  );
+  pointer-events: none;
+  z-index: 25;
+}
+
+/* Force LTR for code, measurements, paths & panel UI */
+.ltr-force {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
