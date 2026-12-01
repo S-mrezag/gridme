@@ -2,7 +2,7 @@
 
 **GridMe** is a free and open-source Adobe Creative Cloud CEP extension developed with AI assistance and built to speed up layout grid creation, artboard organization, and precision spacing workflows inside **Adobe Illustrator**.
 
-🌐 **Website & Live Interactive Demo:** (https://s-mrezag.github.io/gridme-by-mrezag/)
+🌐 **Website & Live Interactive Demo:** [Gridme-by-mrezag](https://s-mrezag.github.io/gridme-by-mrezag/)
 ## Key Features
 
 - **Precision Grid Generation:** Quickly build customizable columns, rows, gutters, and margins aligned to your active artboards.
