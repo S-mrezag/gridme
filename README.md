@@ -13,7 +13,7 @@
 
 ## Installation
 
-1. Download the latest **`GridMe-Illustrator-CEP.zip`** release from the [Website](https://s-mrezag.github.io/gridme/) or the **Releases** section.
+1. Download the latest **`GridMe-Illustrator-CEP.zip`** release from the [Website](https://s-mrezag.github.io/gridme-by-mrezag/) or the **Releases** section.
 2. Extract the archive and follow the included `INSTALL.md` / `README-INSTALL.txt` instructions to place the extension folder into your Adobe Illustrator CEP extensions directory:
    - **Windows:** `C:\Program Files (x86)\Common Files\Adobe\CEP\extensions\`
    - **macOS:** `/Library/Application Support/Adobe/CEP/extensions/`
