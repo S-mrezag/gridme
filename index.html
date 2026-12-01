@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>GridMe — Precision Logo Construction Engine for Adobe Illustrator</title>
-  <meta name="description" content="GridMe Free is an Adobe Illustrator CEP extension that analyzes vector logo geometry to generate structural construction grids, true arc circles, Bezier anchors & handles, clearspace zones, and dimension specs." />
+  <title>GridMe — Free &amp; Open-Source Logo Construction Engine for Illustrator</title>
+  <meta name="description" content="Free and open-source Adobe Illustrator CEP extension for geometric logo construction grids, true arc circles, anchors, handles, clearspace, and dimensions." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -16,7 +16,7 @@
   <div class="drafting-bg" aria-hidden="true"></div>
 
   <!-- 1. TOP NAVIGATION -->
-  <header class="site-nav">
+  <header class="site-nav ltr-force">
     <div class="container nav-inner">
       <a href="#top" class="nav-brand">
         <img src="assets/logo.png" alt="GRIDME" class="nav-logo" />
@@ -24,20 +24,21 @@
       </a>
 
       <nav class="nav-links" id="navLinks" aria-label="Primary">
-        <a href="#features" class="nav-link" data-i18n="nav.features">Features</a>
         <a href="#live-demo" class="nav-link" data-i18n="nav.liveDemo">Live Demo</a>
-        <a href="#workflow" class="nav-link" data-i18n="nav.workflow">Workflow</a>
+        <a href="#features" class="nav-link" data-i18n="nav.features">Features</a>
         <a href="#install" class="nav-link" data-i18n="nav.install">Install</a>
         <a href="#open-source" class="nav-link" data-i18n="nav.support">Open Source</a>
         <a href="#faq" class="nav-link" data-i18n="nav.faq">FAQ</a>
+        <a href="downloads/GridMe-Illustrator-CEP.zip" download="GridMe-Illustrator-CEP.zip" class="btn-primary chamfer-sm nav-download-mobile" data-zip-link data-i18n="nav.download">Download ZIP</a>
       </nav>
 
       <div class="nav-actions">
         <div class="lang-toggle ltr-force" role="group" aria-label="Language Switcher">
           <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="fr">FR</button>
           <button type="button" class="lang-btn" data-lang="ar">AR</button>
         </div>
-        <a href="downloads/GridMe-Illustrator-CEP.zip" download="GridMe-Illustrator-CEP.zip" class="btn-primary chamfer-sm" data-zip-link data-i18n="nav.download">Download ZIP</a>
+        <a href="downloads/GridMe-Illustrator-CEP.zip" download="GridMe-Illustrator-CEP.zip" class="btn-primary chamfer-sm nav-download-desktop" data-zip-link data-i18n="nav.download">Download ZIP</a>
         <button type="button" class="nav-mobile-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <line x1="3" y1="6" x2="21" y2="6" />
@@ -55,10 +56,10 @@
       <div class="container">
         <div class="hero-header-grid">
           <div>
-            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 18px;">
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 16px;">
               <div class="hero-kicker" style="margin-bottom: 0;">
                 <span class="kicker-dot"></span>
-                <span data-i18n="hero.kicker">Free &amp; Open-Source Adobe Illustrator CEP Extension</span>
+                <span data-i18n="hero.kicker">Adobe Illustrator CEP · EN / FR / AR</span>
               </div>
               <span class="oss-pill ltr-force" data-i18n="hero.ossBadge">100% Free · Open Source</span>
             </div>
@@ -66,25 +67,40 @@
               Precision <span class="accent">Logo Construction</span> Inside Illustrator.
             </h1>
             <p class="hero-sub" data-i18n="hero.sub">
-              Completely free and open source. Select any vector mark in Adobe Illustrator and generate clean construction grids, circumcircle-verified arc geometry, Bezier anchors &amp; handles, clearspace rules, and dimension specs on a non-destructive artboard.
+              Generate non-destructive construction grids, true circles, anchors, handles, clearspace, and dimensions in one click.
             </p>
           </div>
 
           <div class="hero-cta-box">
             <div class="hero-cta-row">
               <a href="downloads/GridMe-Illustrator-CEP.zip" download="GridMe-Illustrator-CEP.zip" class="btn-primary chamfer-sm hero-btn-lg" data-zip-link data-i18n="hero.ctaPrimary">Download ZIP (with Install Guide)</a>
-              <button type="button" class="btn-secondary chamfer-sm hero-btn-lg" id="heroDownloadBtn" data-i18n="hero.ctaSecondary">Package Info &amp; Setup</button>
+              <button type="button" class="btn-secondary chamfer-sm hero-btn-lg" id="heroDownloadBtn" data-i18n="hero.ctaSecondary">Package Info</button>
             </div>
-            <div class="hero-specs-strip ltr-force">
-              <span><strong>License:</strong> Free &amp; Open Source</span>
-              <span><strong>Host:</strong> ILST 19.0+</span>
-              <span><strong>Build:</strong> v1.0.0 Beta</span>
+            <div class="hero-meta-row">
+              <div class="hero-specs-strip ltr-force">
+                <span><strong>Host:</strong> ILST 19.0+</span>
+                <span><strong>Sync:</strong> EN / FR / AR</span>
+                <span><strong>Build:</strong> v1.0.0 Beta</span>
+              </div>
+              <div class="hero-social-links ltr-force" aria-label="Connect">
+                <a href="https://github.com/S-mrezag/gridme-by-mrezag" target="_blank" rel="noopener noreferrer" class="hero-social-btn gh chamfer-sm" data-repo-link aria-label="GitHub" title="GitHub">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                </a>
+                <a href="https://www.instagram.com/smrezag?hvrq=enQzcGJqNm9tb2Jy&utm_source=qr" target="_blank" rel="noopener noreferrer" class="hero-social-btn ig chamfer-sm" data-instagram-link aria-label="Instagram" title="Instagram">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                </a>
+              </div>
             </div>
           </div>
         </div>
 
         <!-- INTERACTIVE HERO SIMULATOR WORKBENCH -->
-        <div class="sim-workbench chamfer-box" aria-label="Interactive GridMe CEP Panel Simulator">
+        <div class="sim-workbench chamfer-box" id="simWorkbench" data-mobile-view="panel" aria-label="Interactive GridMe CEP Panel Simulator">
+          <div class="sim-mobile-bar" role="tablist" aria-label="Simulator View Switcher">
+            <button type="button" class="sim-mobile-tab active" data-sim-view="panel" data-i18n="sim.mobilePanel">Panel Controls</button>
+            <button type="button" class="sim-mobile-tab" data-sim-view="canvas" data-i18n="sim.mobileCanvas">Live Artboard</button>
+          </div>
+
           <!-- LEFT: FAITHFUL GRIDME CEP PANEL REPLICA -->
           <div class="cep-host-column">
             <div class="cep-panel-frame chamfer-sm" id="simPanelRoot">
@@ -96,7 +112,10 @@
                     <span class="cep-v-badge">Free</span>
                   </div>
                 </div>
-                <button type="button" id="simBtnInfo" class="cep-icon-btn" title="Info & Shortcuts">
+                <button type="button" id="simBtnLang" class="cep-icon-btn cep-lang-btn" title="Switch Panel Language">
+                  <span id="simLangBadge">EN</span>
+                </button>
+                <button type="button" id="simBtnInfo" class="cep-icon-btn" title="Info &amp; Links">
                   <span class="cep-serif-i">i</span>
                 </button>
                 <button type="button" id="simBtnReset" class="cep-icon-btn" title="Reset Defaults">
@@ -110,8 +129,32 @@
               <!-- Info Drawer -->
               <div id="simInfoDrawer" class="cep-info-drawer">
                 <div class="cep-info-inner">
-                  <div><strong>GridMe Free</strong> — Precision Logo Construction Engine</div>
-                  <div class="cep-info-sub">Drag numbers horizontally to scrub, click preview parts to jump, or save presets.</div>
+                  <div class="cep-info-head">
+                    <strong>GridMe Free</strong>
+                    <span class="cep-info-oss">100% Free &amp; Open Source</span>
+                  </div>
+                  <div class="cep-info-sub">Auto-syncs with Illustrator UI language (EN / FR / AR).</div>
+                  <div class="cep-info-actions">
+                    <a href="https://github.com/S-mrezag/gridme-by-mrezag" target="_blank" rel="noopener noreferrer" class="cep-info-act" data-repo-link>Suggest Idea</a>
+                    <a href="https://github.com/S-mrezag/gridme-by-mrezag" target="_blank" rel="noopener noreferrer" class="cep-info-act" data-issues-link>Report Issue</a>
+                  </div>
+                  <div class="cep-info-social">
+                    <span class="cep-info-sub" style="margin:0;">Connect</span>
+                    <div class="cep-social-group">
+                      <button type="button" class="cep-social-btn sim-soc-web" aria-label="Website" title="Website">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                      </button>
+                      <button type="button" class="cep-social-btn sim-soc-gh" aria-label="GitHub" title="GitHub">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                      </button>
+                      <button type="button" class="cep-social-btn sim-soc-ig" aria-label="Instagram" title="Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                      </button>
+                      <button type="button" class="cep-social-btn sim-soc-em" aria-label="Contact Email" title="Contact">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                      </button>
+                    </div>
+                  </div>
                 </div>
               </div>
 
@@ -138,7 +181,7 @@
                   <button type="button" id="simBtnCancelPreset" class="cep-inline-act" title="Cancel">✕</button>
                 </div>
 
-                <button type="button" id="simBtnSavePreset" class="cep-icon-btn" title="Save Current Settings as Preset">
+                <button type="button" id="simBtnSavePreset" class="cep-icon-btn" title="Save Preset">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z" />
                     <polyline points="17 21 17 13 7 13 7 21" />
@@ -163,21 +206,21 @@
                     <polyline points="2 17 12 22 22 17" />
                     <polyline points="2 12 12 17 22 12" />
                   </svg>
-                  <span>Elements</span>
+                  <span data-sim-i18n="tab.elements">Elements</span>
                 </button>
                 <button type="button" class="cep-folder-tab" data-sim-tab="appearance">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
                     <rect x="3" y="3" width="10" height="10" rx="1" />
                     <rect x="11" y="11" width="10" height="10" rx="1" />
                   </svg>
-                  <span>Appearance</span>
+                  <span data-sim-i18n="tab.appearance">Appearance</span>
                 </button>
                 <button type="button" class="cep-folder-tab" data-sim-tab="rules">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
                     <path d="M21 6H3v12h18V6z" />
                     <path d="M7 6v4M11 6v3M15 6v4M19 6v3" />
                   </svg>
-                  <span>Rules</span>
+                  <span data-sim-i18n="tab.rules">Rules</span>
                 </button>
               </div>
 
@@ -191,31 +234,25 @@
                       <div class="cep-mod-box chamfer-sm theme-anchor is-enabled is-open" data-sim-module="anchor">
                         <div class="cep-mod-head">
                           <div class="cep-mod-icon" data-sim-toggle="anchor"><img src="assets/icon_anchor.png" alt="Anchor" /></div>
-                          <div class="cep-mod-title" data-sim-toggle="anchor">Anchor</div>
+                          <div class="cep-mod-title" data-sim-toggle="anchor" data-sim-i18n="mod.anchor">Anchor</div>
                           <div class="cep-mod-switch-cell">
                             <button type="button" class="cep-switch on" id="simSw_anchor"><span class="knob"></span></button>
                           </div>
                         </div>
                         <div class="cep-mod-body">
                           <div class="cep-row">
-                            <div class="cep-lbl">Shape</div>
+                            <div class="cep-lbl" data-sim-i18n="lbl.shape">Shape</div>
                             <div class="cep-val cep-split" id="simSeg_anchorShape">
-                              <button type="button" class="cep-sub-btn" data-val="Circle" title="Circle">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="5" /></svg>
-                              </button>
-                              <button type="button" class="cep-sub-btn active" data-val="Square" title="Square">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="7" y="7" width="10" height="10" /></svg>
-                              </button>
+                              <button type="button" class="cep-sub-btn" data-val="Circle" title="Circle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="5" /></svg></button>
+                              <button type="button" class="cep-sub-btn active" data-val="Square" title="Square"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="7" y="7" width="10" height="10" /></svg></button>
                             </div>
-                            <div class="cep-lbl">Color</div>
+                            <div class="cep-lbl" data-sim-i18n="lbl.color">Color</div>
                             <div class="cep-val">
-                              <button type="button" class="cep-sub-btn sim-color-trig" data-color-key="anchorColor" data-no-none="true">
-                                <span class="cep-swatch-fill" id="simSwFill_anchorColor"></span>
-                              </button>
+                              <button type="button" class="cep-sub-btn sim-color-trig" data-color-key="anchorColor" data-no-none="true"><span class="cep-swatch-fill" id="simSwFill_anchorColor"></span></button>
                             </div>
                           </div>
                           <div class="cep-row">
-                            <div class="cep-lbl">Size</div>
+                            <div class="cep-lbl" data-sim-i18n="lbl.size">Size</div>
                             <div class="cep-val cep-stepper span-3" data-target="simAnchorSize" data-step="1" data-min="1" data-max="24">
                               <button type="button" class="cep-st-btn minus">−</button>
                               <input type="text" id="simAnchorSize" class="cep-st-val" value="7" />
@@ -226,13 +263,9 @@
                       </div>
                     </div>
 
-                    <!-- Link Anchor <-> Handle -->
                     <div class="cep-link-divider">
-                      <button type="button" id="simBtnLinkAH" class="cep-link-btn active" title="Proportional Link: Anchor & Handle">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                          <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
-                          <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
-                        </svg>
+                      <button type="button" id="simBtnLinkAH" class="cep-link-btn active" title="Proportional Link: Anchor &amp; Handle">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" /><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" /></svg>
                       </button>
                     </div>
 
@@ -241,33 +274,31 @@
                       <div class="cep-mod-box chamfer-sm theme-handle is-enabled is-open" data-sim-module="handle">
                         <div class="cep-mod-head">
                           <div class="cep-mod-icon" data-sim-toggle="handle"><img src="assets/icon_handle.png" alt="Handle" /></div>
-                          <div class="cep-mod-title" data-sim-toggle="handle">Handle</div>
+                          <div class="cep-mod-title" data-sim-toggle="handle" data-sim-i18n="mod.handle">Handle</div>
                           <div class="cep-mod-switch-cell">
                             <button type="button" class="cep-switch on" id="simSw_handle"><span class="knob"></span></button>
                           </div>
                         </div>
                         <div class="cep-mod-body">
                           <div class="cep-row">
-                            <div class="cep-lbl">Shape</div>
+                            <div class="cep-lbl" data-sim-i18n="lbl.shape">Shape</div>
                             <div class="cep-val cep-split" id="simSeg_handleShape">
                               <button type="button" class="cep-sub-btn active" data-val="Circle"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="5.5" /></svg></button>
                               <button type="button" class="cep-sub-btn" data-val="Square"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="7" y="7" width="10" height="10" /></svg></button>
                             </div>
-                            <div class="cep-lbl">Color</div>
+                            <div class="cep-lbl" data-sim-i18n="lbl.color">Color</div>
                             <div class="cep-val">
-                              <button type="button" class="cep-sub-btn sim-color-trig" data-color-key="handleColor" data-no-none="true">
-                                <span class="cep-swatch-fill" id="simSwFill_handleColor"></span>
-                              </button>
+                              <button type="button" class="cep-sub-btn sim-color-trig" data-color-key="handleColor" data-no-none="true"><span class="cep-swatch-fill" id="simSwFill_handleColor"></span></button>
                             </div>
                           </div>
                           <div class="cep-row">
-                            <div class="cep-lbl">Size</div>
+                            <div class="cep-lbl" data-sim-i18n="lbl.size">Size</div>
                             <div class="cep-val cep-stepper" data-target="simHandleSize" data-step="1" data-min="1" data-max="22">
                               <button type="button" class="cep-st-btn minus">−</button>
                               <input type="text" id="simHandleSize" class="cep-st-val" value="6" />
                               <button type="button" class="cep-st-btn plus">+</button>
                             </div>
-                            <div class="cep-lbl">Line</div>
+                            <div class="cep-lbl" data-sim-i18n="lbl.line">Line</div>
                             <div class="cep-val cep-stepper" data-target="simHandleLine" data-step="0.2" data-min="0.2" data-max="6">
                               <button type="button" class="cep-st-btn minus">−</button>
                               <input type="text" id="simHandleLine" class="cep-st-val" value="1" />
@@ -283,30 +314,28 @@
                       <div class="cep-mod-box chamfer-sm theme-grid is-enabled is-open" data-sim-module="grid">
                         <div class="cep-mod-head">
                           <div class="cep-mod-icon" data-sim-toggle="grid"><img src="assets/icon_grid.png" alt="Grid" /></div>
-                          <div class="cep-mod-title" data-sim-toggle="grid">Grid</div>
+                          <div class="cep-mod-title" data-sim-toggle="grid" data-sim-i18n="mod.grid">Grid</div>
                           <div class="cep-mod-switch-cell">
                             <button type="button" class="cep-switch on" id="simSw_grid"><span class="knob"></span></button>
                           </div>
                         </div>
                         <div class="cep-mod-body">
                           <div class="cep-row">
-                            <div class="cep-lbl">Stroke</div>
+                            <div class="cep-lbl" data-sim-i18n="lbl.stroke">Stroke</div>
                             <div class="cep-val cep-stepper" data-target="simGridStroke" data-step="0.1" data-min="0.1" data-max="4">
                               <button type="button" class="cep-st-btn minus">−</button>
                               <input type="text" id="simGridStroke" class="cep-st-val" value="0.5" />
                               <button type="button" class="cep-st-btn plus">+</button>
                             </div>
-                            <div class="cep-lbl">Color</div>
+                            <div class="cep-lbl" data-sim-i18n="lbl.color">Color</div>
                             <div class="cep-val">
-                              <button type="button" class="cep-sub-btn sim-color-trig" data-color-key="gridStroke" data-no-none="true">
-                                <span class="cep-swatch-stroke" id="simSwStk_gridStroke"></span>
-                              </button>
+                              <button type="button" class="cep-sub-btn sim-color-trig" data-color-key="gridStroke" data-no-none="true"><span class="cep-swatch-stroke" id="simSwStk_gridStroke"></span></button>
                             </div>
                           </div>
                           <div class="cep-row">
-                            <div class="cep-lbl">Margin</div>
+                            <div class="cep-lbl" data-sim-i18n="lbl.margin">Margin</div>
                             <div class="cep-val">
-                              <button type="button" class="cep-sub-btn active" id="simBtnGridFull">Full</button>
+                              <button type="button" class="cep-sub-btn active" id="simBtnGridFull" data-sim-i18n="lbl.full">Full</button>
                             </div>
                             <div class="cep-val cep-stepper span-2 is-disabled" id="simGridMarginStepper" data-target="simGridCustomSize" data-step="10" data-min="10" data-max="200">
                               <button type="button" class="cep-st-btn minus">−</button>
@@ -315,33 +344,21 @@
                             </div>
                           </div>
                           <div class="cep-row dashed-row">
-                            <button type="button" class="cep-toggle-btn" id="simBtnGridDashed">
-                              <span class="cep-tg-dot"></span><span>Dashed</span>
-                            </button>
+                            <button type="button" class="cep-toggle-btn" id="simBtnGridDashed"><span class="cep-tg-dot"></span><span data-sim-i18n="lbl.dashed">Dashed</span></button>
                             <div class="cep-val cep-stepper is-disabled" id="simGridDashStepper" data-target="simGridDash" data-step="1" data-min="1" data-max="24">
-                              <span class="cep-st-prefix">D</span>
-                              <button type="button" class="cep-st-btn minus">−</button>
-                              <input type="text" id="simGridDash" class="cep-st-val" value="4" />
-                              <button type="button" class="cep-st-btn plus">+</button>
+                              <span class="cep-st-prefix">D</span><button type="button" class="cep-st-btn minus">−</button><input type="text" id="simGridDash" class="cep-st-val" value="4" /><button type="button" class="cep-st-btn plus">+</button>
                             </div>
                             <div class="cep-val cep-stepper is-disabled" id="simGridGapStepper" data-target="simGridGap" data-step="1" data-min="1" data-max="24">
-                              <span class="cep-st-prefix">G</span>
-                              <button type="button" class="cep-st-btn minus">−</button>
-                              <input type="text" id="simGridGap" class="cep-st-val" value="4" />
-                              <button type="button" class="cep-st-btn plus">+</button>
+                              <span class="cep-st-prefix">G</span><button type="button" class="cep-st-btn minus">−</button><input type="text" id="simGridGap" class="cep-st-val" value="4" /><button type="button" class="cep-st-btn plus">+</button>
                             </div>
                           </div>
                         </div>
                       </div>
                     </div>
 
-                    <!-- Link Grid <-> Circle -->
                     <div class="cep-link-divider">
-                      <button type="button" id="simBtnLinkGC" class="cep-link-btn active" title="Proportional Link: Grid & Circle Stroke">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                          <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
-                          <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
-                        </svg>
+                      <button type="button" id="simBtnLinkGC" class="cep-link-btn active" title="Proportional Link: Grid &amp; Circle Stroke">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" /><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" /></svg>
                       </button>
                     </div>
 
@@ -350,41 +367,31 @@
                       <div class="cep-mod-box chamfer-sm theme-circle is-enabled is-open" data-sim-module="circle">
                         <div class="cep-mod-head">
                           <div class="cep-mod-icon" data-sim-toggle="circle"><img src="assets/icon_circle.png" alt="Circle" /></div>
-                          <div class="cep-mod-title" data-sim-toggle="circle">Circle</div>
+                          <div class="cep-mod-title" data-sim-toggle="circle" data-sim-i18n="mod.circle">Circle</div>
                           <div class="cep-mod-switch-cell">
                             <button type="button" class="cep-switch on" id="simSw_circle"><span class="knob"></span></button>
                           </div>
                         </div>
                         <div class="cep-mod-body">
                           <div class="cep-row">
-                            <div class="cep-lbl">Stroke</div>
+                            <div class="cep-lbl" data-sim-i18n="lbl.stroke">Stroke</div>
                             <div class="cep-val cep-stepper" data-target="simCircleStroke" data-step="0.1" data-min="0.1" data-max="4">
                               <button type="button" class="cep-st-btn minus">−</button>
                               <input type="text" id="simCircleStroke" class="cep-st-val" value="0.5" />
                               <button type="button" class="cep-st-btn plus">+</button>
                             </div>
-                            <div class="cep-lbl">Color</div>
+                            <div class="cep-lbl" data-sim-i18n="lbl.color">Color</div>
                             <div class="cep-val">
-                              <button type="button" class="cep-sub-btn sim-color-trig" data-color-key="circleStroke" data-no-none="true">
-                                <span class="cep-swatch-stroke" id="simSwStk_circleStroke"></span>
-                              </button>
+                              <button type="button" class="cep-sub-btn sim-color-trig" data-color-key="circleStroke" data-no-none="true"><span class="cep-swatch-stroke" id="simSwStk_circleStroke"></span></button>
                             </div>
                           </div>
                           <div class="cep-row dashed-row">
-                            <button type="button" class="cep-toggle-btn" id="simBtnCircleDashed">
-                              <span class="cep-tg-dot"></span><span>Dashed</span>
-                            </button>
+                            <button type="button" class="cep-toggle-btn" id="simBtnCircleDashed"><span class="cep-tg-dot"></span><span data-sim-i18n="lbl.dashed">Dashed</span></button>
                             <div class="cep-val cep-stepper is-disabled" id="simCircleDashStepper" data-target="simCircleDash" data-step="1" data-min="1" data-max="24">
-                              <span class="cep-st-prefix">D</span>
-                              <button type="button" class="cep-st-btn minus">−</button>
-                              <input type="text" id="simCircleDash" class="cep-st-val" value="3" />
-                              <button type="button" class="cep-st-btn plus">+</button>
+                              <span class="cep-st-prefix">D</span><button type="button" class="cep-st-btn minus">−</button><input type="text" id="simCircleDash" class="cep-st-val" value="3" /><button type="button" class="cep-st-btn plus">+</button>
                             </div>
                             <div class="cep-val cep-stepper is-disabled" id="simCircleGapStepper" data-target="simCircleGap" data-step="1" data-min="1" data-max="24">
-                              <span class="cep-st-prefix">G</span>
-                              <button type="button" class="cep-st-btn minus">−</button>
-                              <input type="text" id="simCircleGap" class="cep-st-val" value="3" />
-                              <button type="button" class="cep-st-btn plus">+</button>
+                              <span class="cep-st-prefix">G</span><button type="button" class="cep-st-btn minus">−</button><input type="text" id="simCircleGap" class="cep-st-val" value="3" /><button type="button" class="cep-st-btn plus">+</button>
                             </div>
                           </div>
                         </div>
@@ -394,28 +401,23 @@
 
                   <!-- TAB 2: APPEARANCE -->
                   <div class="cep-tab-panel" id="simTab_appearance">
-                    <!-- Logo Style -->
                     <div class="cep-mod-section">
                       <div class="cep-mod-box chamfer-sm theme-logo is-enabled is-open" data-sim-module="logoStyle">
                         <div class="cep-mod-head">
                           <div class="cep-mod-icon" data-sim-toggle="logoStyle"><img src="assets/icon_appearance.png" alt="Logo" /></div>
-                          <div class="cep-mod-title" data-sim-toggle="logoStyle">Logo</div>
+                          <div class="cep-mod-title" data-sim-toggle="logoStyle" data-sim-i18n="mod.logo">Logo</div>
                           <div class="cep-mod-switch-cell">
                             <button type="button" class="cep-switch on" id="simSw_logoStyle"><span class="knob"></span></button>
                           </div>
                         </div>
                         <div class="cep-mod-body">
                           <div class="cep-row">
-                            <div class="cep-lbl">Color</div>
+                            <div class="cep-lbl" data-sim-i18n="lbl.color">Color</div>
                             <div class="cep-val cep-split">
-                              <button type="button" class="cep-sub-btn sim-color-trig" data-color-key="logoFill" title="Logo Fill">
-                                <span class="cep-swatch-fill is-none" id="simSwFill_logoFill"></span>
-                              </button>
-                              <button type="button" class="cep-sub-btn sim-color-trig" data-color-key="logoOutline" data-no-none="true" title="Logo Stroke">
-                                <span class="cep-swatch-stroke" id="simSwStk_logoOutline"></span>
-                              </button>
+                              <button type="button" class="cep-sub-btn sim-color-trig" data-color-key="logoFill" title="Logo Fill"><span class="cep-swatch-fill is-none" id="simSwFill_logoFill"></span></button>
+                              <button type="button" class="cep-sub-btn sim-color-trig" data-color-key="logoOutline" data-no-none="true" title="Logo Stroke"><span class="cep-swatch-stroke" id="simSwStk_logoOutline"></span></button>
                             </div>
-                            <div class="cep-lbl">Stroke</div>
+                            <div class="cep-lbl" data-sim-i18n="lbl.stroke">Stroke</div>
                             <div class="cep-val cep-stepper" data-target="simLogoStroke" data-step="0.2" data-min="0.4" data-max="6">
                               <button type="button" class="cep-st-btn minus">−</button>
                               <input type="text" id="simLogoStroke" class="cep-st-val" value="1.4" />
@@ -426,61 +428,33 @@
                       </div>
                     </div>
 
-                    <!-- Background Style -->
                     <div class="cep-mod-section">
                       <div class="cep-mod-box chamfer-sm theme-bg is-enabled is-open" data-sim-module="bgStyle">
                         <div class="cep-mod-head">
                           <div class="cep-mod-icon" data-sim-toggle="bgStyle">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                              <rect x="3" y="4" width="18" height="16" rx="1" />
-                              <line x1="3" y1="9" x2="21" y2="9" />
-                            </svg>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="1" /><line x1="3" y1="9" x2="21" y2="9" /></svg>
                           </div>
-                          <div class="cep-mod-title" data-sim-toggle="bgStyle">Background</div>
+                          <div class="cep-mod-title" data-sim-toggle="bgStyle" data-sim-i18n="mod.background">Background</div>
                           <div class="cep-mod-switch-cell">
                             <button type="button" class="cep-switch on" id="simSw_bgStyle"><span class="knob"></span></button>
                           </div>
                         </div>
                         <div class="cep-mod-body">
                           <div class="cep-row">
-                            <div class="cep-lbl">Color</div>
-                            <div class="cep-val">
-                              <button type="button" class="cep-sub-btn sim-color-trig" data-color-key="artboardBg">
-                                <span class="cep-swatch-fill" id="simSwFill_artboardBg"></span>
-                              </button>
-                            </div>
-                            <div class="cep-lbl">Unit</div>
+                            <div class="cep-lbl" data-sim-i18n="lbl.color">Color</div>
+                            <div class="cep-val"><button type="button" class="cep-sub-btn sim-color-trig" data-color-key="artboardBg"><span class="cep-swatch-fill" id="simSwFill_artboardBg"></span></button></div>
+                            <div class="cep-lbl" data-sim-i18n="lbl.unit">Unit</div>
                             <div class="cep-val">
                               <select id="simAbUnitSelect" class="cep-unit-select" aria-label="Artboard Unit">
-                                <option value="px">px</option>
-                                <option value="pt">pt</option>
-                                <option value="mm">mm</option>
-                                <option value="cm">cm</option>
-                                <option value="in">in</option>
+                                <option value="px">px</option><option value="pt">pt</option><option value="mm">mm</option><option value="cm">cm</option><option value="in">in</option>
                               </select>
                             </div>
                           </div>
                           <div class="cep-row">
-                            <div class="cep-lbl icon-lbl" title="Width Padding">
-                              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                                <polyline points="7 8 3 12 7 16" /><polyline points="17 8 21 12 17 16" /><line x1="3" y1="12" x2="21" y2="12" />
-                              </svg>
-                            </div>
-                            <div class="cep-val cep-stepper" data-target="simAbPadW" data-step="20" data-min="40" data-max="900">
-                              <button type="button" class="cep-st-btn minus">−</button>
-                              <input type="text" id="simAbPadW" class="cep-st-val" value="500" />
-                              <button type="button" class="cep-st-btn plus">+</button>
-                            </div>
-                            <div class="cep-lbl icon-lbl" title="Height Padding">
-                              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                                <polyline points="8 7 12 3 16 7" /><polyline points="8 17 12 21 16 17" /><line x1="12" y1="3" x2="12" y2="21" />
-                              </svg>
-                            </div>
-                            <div class="cep-val cep-stepper" data-target="simAbPadH" data-step="20" data-min="40" data-max="900">
-                              <button type="button" class="cep-st-btn minus">−</button>
-                              <input type="text" id="simAbPadH" class="cep-st-val" value="300" />
-                              <button type="button" class="cep-st-btn plus">+</button>
-                            </div>
+                            <div class="cep-lbl icon-lbl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="7 8 3 12 7 16" /><polyline points="17 8 21 12 17 16" /><line x1="3" y1="12" x2="21" y2="12" /></svg></div>
+                            <div class="cep-val cep-stepper" data-target="simAbPadW" data-step="20" data-min="40" data-max="900"><button type="button" class="cep-st-btn minus">−</button><input type="text" id="simAbPadW" class="cep-st-val" value="500" /><button type="button" class="cep-st-btn plus">+</button></div>
+                            <div class="cep-lbl icon-lbl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="8 7 12 3 16 7" /><polyline points="8 17 12 21 16 17" /><line x1="12" y1="3" x2="12" y2="21" /></svg></div>
+                            <div class="cep-val cep-stepper" data-target="simAbPadH" data-step="20" data-min="40" data-max="900"><button type="button" class="cep-st-btn minus">−</button><input type="text" id="simAbPadH" class="cep-st-val" value="300" /><button type="button" class="cep-st-btn plus">+</button></div>
                           </div>
                         </div>
                       </div>
@@ -489,104 +463,60 @@
 
                   <!-- TAB 3: RULES -->
                   <div class="cep-tab-panel" id="simTab_rules">
-                    <!-- Clearspace -->
                     <div class="cep-mod-section">
                       <div class="cep-mod-box chamfer-sm theme-clearspace is-open" data-sim-module="clearspace">
                         <div class="cep-mod-head">
-                          <div class="cep-mod-icon" data-sim-toggle="clearspace">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
-                              <rect x="4" y="4" width="16" height="16" stroke-dasharray="3 2" />
-                              <rect x="8" y="8" width="8" height="8" />
-                            </svg>
-                          </div>
-                          <div class="cep-mod-title" data-sim-toggle="clearspace">Clearspace</div>
+                          <div class="cep-mod-icon" data-sim-toggle="clearspace"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="4" width="16" height="16" stroke-dasharray="3 2" /><rect x="8" y="8" width="8" height="8" /></svg></div>
+                          <div class="cep-mod-title" data-sim-toggle="clearspace" data-sim-i18n="mod.clearspace">Clearspace</div>
                           <div class="cep-mod-switch-cell">
                             <button type="button" class="cep-switch" id="simSw_clearspace"><span class="knob"></span></button>
                           </div>
                         </div>
                         <div class="cep-mod-body">
                           <div class="cep-row">
-                            <button type="button" class="cep-toggle-btn active" id="simBtnCsRatio">
-                              <span class="cep-tg-dot"></span><span>Ratio</span>
-                            </button>
-                            <div class="cep-val cep-stepper" id="simCsRatioStepper" data-target="simCsRatioVal" data-step="0.5" data-min="0.5" data-max="4">
-                              <button type="button" class="cep-st-btn minus">−</button>
-                              <input type="text" id="simCsRatioVal" class="cep-st-val" value="1" />
-                              <button type="button" class="cep-st-btn plus">+</button>
-                            </div>
-                            <div class="cep-lbl">Unit</div>
+                            <button type="button" class="cep-toggle-btn active" id="simBtnCsRatio"><span class="cep-tg-dot"></span><span data-sim-i18n="lbl.ratio">Ratio</span></button>
+                            <div class="cep-val cep-stepper" id="simCsRatioStepper" data-target="simCsRatioVal" data-step="0.5" data-min="0.5" data-max="4"><button type="button" class="cep-st-btn minus">−</button><input type="text" id="simCsRatioVal" class="cep-st-val" value="1" /><button type="button" class="cep-st-btn plus">+</button></div>
+                            <div class="cep-lbl" data-sim-i18n="lbl.unit">Unit</div>
                             <div class="cep-val">
-                              <select id="simCsUnitSelect" class="cep-unit-select" aria-label="Clearspace Unit">
-                                <option value="X">X</option>
-                                <option value="px">px</option>
-                                <option value="pt">pt</option>
-                                <option value="mm">mm</option>
-                              </select>
+                              <select id="simCsUnitSelect" class="cep-unit-select" aria-label="Clearspace Unit"><option value="X">X</option><option value="px">px</option><option value="pt">pt</option><option value="mm">mm</option></select>
                             </div>
                           </div>
                           <div class="cep-row">
-                            <div class="cep-lbl">Color</div>
-                            <div class="cep-val">
-                              <button type="button" class="cep-sub-btn sim-color-trig" data-color-key="clearspaceColor" data-no-none="true">
-                                <span class="cep-swatch-stroke" id="simSwStk_clearspaceColor"></span>
-                              </button>
-                            </div>
-                            <div class="cep-lbl">Label</div>
-                            <div class="cep-val">
-                              <button type="button" class="cep-sub-btn active" id="simBtnCsLabel">Show</button>
-                            </div>
+                            <div class="cep-lbl" data-sim-i18n="lbl.color">Color</div>
+                            <div class="cep-val"><button type="button" class="cep-sub-btn sim-color-trig" data-color-key="clearspaceColor" data-no-none="true"><span class="cep-swatch-stroke" id="simSwStk_clearspaceColor"></span></button></div>
+                            <div class="cep-lbl" data-sim-i18n="lbl.label">Label</div>
+                            <div class="cep-val"><button type="button" class="cep-sub-btn active" id="simBtnCsLabel">Show</button></div>
                           </div>
                         </div>
                       </div>
                     </div>
 
-                    <!-- Dimensions -->
                     <div class="cep-mod-section">
                       <div class="cep-mod-box chamfer-sm theme-dimensions is-open" data-sim-module="dimensions">
                         <div class="cep-mod-head">
-                          <div class="cep-mod-icon" data-sim-toggle="dimensions">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
-                              <path d="M4 18h16M4 6v12" />
-                              <polyline points="7 9 4 6 1 9" />
-                              <polyline points="17 15 20 18 17 21" />
-                            </svg>
-                          </div>
-                          <div class="cep-mod-title" data-sim-toggle="dimensions">Dimensions</div>
+                          <div class="cep-mod-icon" data-sim-toggle="dimensions"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 18h16M4 6v12" /><polyline points="7 9 4 6 1 9" /><polyline points="17 15 20 18 17 21" /></svg></div>
+                          <div class="cep-mod-title" data-sim-toggle="dimensions" data-sim-i18n="mod.dimensions">Dimensions</div>
                           <div class="cep-mod-switch-cell">
                             <button type="button" class="cep-switch" id="simSw_dimensions"><span class="knob"></span></button>
                           </div>
                         </div>
                         <div class="cep-mod-body">
                           <div class="cep-row">
-                            <div class="cep-lbl">Show</div>
+                            <div class="cep-lbl" data-sim-i18n="lbl.show">Show</div>
                             <div class="cep-val cep-split" id="simSeg_dimMode">
                               <button type="button" class="cep-sub-btn active" data-val="WH">W × H</button>
                               <button type="button" class="cep-sub-btn" data-val="Ratio">Ratio</button>
                             </div>
-                            <div class="cep-lbl">Color</div>
-                            <div class="cep-val">
-                              <button type="button" class="cep-sub-btn sim-color-trig" data-color-key="dimColor" data-no-none="true">
-                                <span class="cep-swatch-stroke" id="simSwStk_dimColor"></span>
-                              </button>
-                            </div>
+                            <div class="cep-lbl" data-sim-i18n="lbl.color">Color</div>
+                            <div class="cep-val"><button type="button" class="cep-sub-btn sim-color-trig" data-color-key="dimColor" data-no-none="true"><span class="cep-swatch-stroke" id="simSwStk_dimColor"></span></button></div>
                           </div>
                           <div class="cep-row">
-                            <div class="cep-lbl">Offset</div>
-                            <div class="cep-val cep-stepper span-3" data-target="simDimOffset" data-step="2" data-min="6" data-max="48">
-                              <button type="button" class="cep-st-btn minus">−</button>
-                              <input type="text" id="simDimOffset" class="cep-st-val" value="24" />
-                              <button type="button" class="cep-st-btn plus">+</button>
-                            </div>
+                            <div class="cep-lbl" data-sim-i18n="lbl.offset">Offset</div>
+                            <div class="cep-val cep-stepper span-3" data-target="simDimOffset" data-step="2" data-min="6" data-max="48"><button type="button" class="cep-st-btn minus">−</button><input type="text" id="simDimOffset" class="cep-st-val" value="24" /><button type="button" class="cep-st-btn plus">+</button></div>
                           </div>
                           <div class="cep-row">
-                            <button type="button" class="cep-toggle-btn active" id="simBtnMinSize">
-                              <span class="cep-tg-dot"></span><span>Min</span>
-                            </button>
-                            <div class="cep-val cep-stepper span-3" id="simMinSizeStepper" data-target="simMinSizeVal" data-step="2" data-min="8" data-max="120">
-                              <button type="button" class="cep-st-btn minus">−</button>
-                              <input type="text" id="simMinSizeVal" class="cep-st-val" value="24" />
-                              <button type="button" class="cep-st-btn plus">+</button>
-                            </div>
+                            <button type="button" class="cep-toggle-btn active" id="simBtnMinSize"><span class="cep-tg-dot"></span><span>Min</span></button>
+                            <div class="cep-val cep-stepper span-3" id="simMinSizeStepper" data-target="simMinSizeVal" data-step="2" data-min="8" data-max="120"><button type="button" class="cep-st-btn minus">−</button><input type="text" id="simMinSizeVal" class="cep-st-val" value="24" /><button type="button" class="cep-st-btn plus">+</button></div>
                           </div>
                         </div>
                       </div>
@@ -595,31 +525,22 @@
                 </div>
               </div>
 
-              <!-- MINI PREVIEW + GENERATE + NEW BOARD -->
+              <!-- MINI PREVIEW + GENERATE / REGENERATE + NEW BOARD -->
               <div class="cep-preview-section">
                 <div class="cep-mini-preview" id="simMiniPreviewBox">
-                  <button type="button" id="simBtnToggleEye" class="cep-eye-btn" title="Toggle Construction Overlay">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                      <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
-                      <circle cx="12" cy="12" r="3" />
-                    </svg>
+                  <button type="button" id="simBtnToggleEye" class="cep-eye-btn" title="Toggle Overlay">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" /><circle cx="12" cy="12" r="3" /></svg>
                   </button>
                   <svg id="cepMiniSvg" viewBox="0 0 280 175" xmlns="http://www.w3.org/2000/svg"></svg>
                 </div>
                 <div class="cep-cta-row">
                   <button type="button" id="simBtnGenerate" class="cep-btn-generate">
-                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                      <path d="M15 4V2M15 16v-2M8 9h2M20 9h2M17.8 11.8L19 13M15 9h.01M17.8 6.2L19 5M3 21l9-9M12.2 6.2L11 5" />
-                    </svg>
-                    <span>Generate</span>
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 4V2M15 16v-2M8 9h2M20 9h2M17.8 11.8L19 13M15 9h.01M17.8 6.2L19 5M3 21l9-9M12.2 6.2L11 5" /></svg>
+                    <span id="simGenerateLabel">Generate</span>
                   </button>
                   <button type="button" id="simBtnNewBoard" class="cep-btn-newboard">
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                      <rect x="3" y="3" width="18" height="18" rx="1" />
-                      <line x1="12" y1="8" x2="12" y2="16" />
-                      <line x1="8" y1="12" x2="16" y2="12" />
-                    </svg>
-                    <span>New Board</span>
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="1" /><line x1="12" y1="8" x2="12" y2="16" /><line x1="8" y1="12" x2="16" y2="12" /></svg>
+                    <span id="simNewBoardLabel">New Board</span>
                   </button>
                 </div>
                 <div class="cep-footer-bar">
@@ -630,7 +551,7 @@
             </div>
           </div>
 
-          <!-- RIGHT: LIVE ILLUSTRATOR ARTBOARD CANVAS -->
+          <!-- RIGHT: LIVE ILLUSTRATOR ARTBOARD CANVAS + 2D MULTI-BOARD MAP -->
           <div class="canvas-stage-col">
             <div class="canvas-topbar">
               <div class="canvas-doc-tabs">
@@ -640,7 +561,8 @@
                 <button type="button" class="doc-sample-btn" data-sample="prism">Prism Crest</button>
               </div>
               <div class="canvas-board-bar ltr-force" id="simBoardBar">
-                <button type="button" class="board-pill active" data-board="active">GridMe_Active_Artboard</button>
+                <button type="button" class="board-pill active" data-board="active">Active_Board</button>
+                <button type="button" class="board-pill" id="simBtn2DGrid">2D Grid</button>
               </div>
             </div>
 
@@ -648,6 +570,14 @@
               <div class="artboard-frame" id="simArtboardFrame">
                 <div class="artboard-tag ltr-force" id="simArtboardTag">GridMe_Active_Artboard · 1142 × 728 px</div>
                 <svg id="mainArtboardSvg" viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg"></svg>
+              </div>
+
+              <div class="board-grid-map ltr-force" id="simBoardGridMap">
+                <div class="bgm-header">
+                  <span>Illustrator Pasteboard · 2D Row-Wrapped Packing</span>
+                  <span id="simBoardGridCount">1 Active + 0 Saved</span>
+                </div>
+                <div class="bgm-cells" id="simBoardGridCells"></div>
               </div>
             </div>
 
@@ -664,170 +594,120 @@
     <section class="section" id="spotlights">
       <div class="container">
         <div class="section-header">
-          <span class="section-eyebrow" data-i18n="spot.eyebrow">Architecture Deep Dive</span>
-          <h2 class="section-title" data-i18n="spot.title">Engineered for Vector Logo Geometry</h2>
-          <p class="section-sub" data-i18n="spot.sub">
-            Click any module below to inspect how GridMe's ExtendScript geometry engine analyzes paths, isolates layers, and enforces brand guidelines.
-          </p>
+          <span class="section-eyebrow" data-i18n="spot.eyebrow">Core Engine</span>
+          <h2 class="section-title" data-i18n="spot.title">Built for Vector Precision</h2>
+          <p class="section-sub" data-i18n="spot.sub">Select a module to test how GridMe builds construction geometry.</p>
         </div>
 
         <div class="spotlights-shell chamfer-box">
           <div class="spotlight-tabs" role="tablist">
             <button type="button" class="spotlight-tab active" data-spot="geometry" style="--spot-accent: var(--mod-circle);">
               <div class="spot-tab-top">
-                <span class="spot-tab-title" data-i18n="spot.t1Title">Structural Grid &amp; True Circle Engine</span>
+                <span class="spot-tab-title" data-i18n="spot.t1Title">Structural Grid &amp; True Circles</span>
                 <span class="spot-tab-tag ltr-force">hostscript.jsx</span>
               </div>
-              <span class="spot-tab-desc" data-i18n="spot.t1Desc">Clusters straight H/V/diagonal alignments and verifies circular Bezier arcs via circumcircle fitting.</span>
+              <span class="spot-tab-desc" data-i18n="spot.t1Desc">Detects H/V/diagonal alignments and true circular arcs.</span>
             </button>
 
             <button type="button" class="spotlight-tab" data-spot="links" style="--spot-accent: var(--mod-anchor);">
               <div class="spot-tab-top">
-                <span class="spot-tab-title" data-i18n="spot.t2Title">Proportional Ratio Links &amp; Scrubbing</span>
+                <span class="spot-tab-title" data-i18n="spot.t2Title">Proportional Ratio Links</span>
                 <span class="spot-tab-tag ltr-force">Anchor ↔ Handle</span>
               </div>
-              <span class="spot-tab-desc" data-i18n="spot.t2Desc">Lock Anchor size with Handle size &amp; line stroke, or lock Grid &amp; Circle strokes together.</span>
+              <span class="spot-tab-desc" data-i18n="spot.t2Desc">Scale Anchor, Handle, Grid, and Circle strokes together.</span>
             </button>
 
             <button type="button" class="spotlight-tab" data-spot="layers" style="--spot-accent: var(--mod-logo);">
               <div class="spot-tab-top">
-                <span class="spot-tab-title" data-i18n="spot.t3Title">Separate Logo_Fill &amp; Logo_Stroke</span>
+                <span class="spot-tab-title" data-i18n="spot.t3Title">Split Logo_Fill &amp; Logo_Stroke</span>
                 <span class="spot-tab-tag ltr-force">Appearance</span>
               </div>
-              <span class="spot-tab-desc" data-i18n="spot.t3Desc">Split into independent Illustrator subgroups so Fill opacity never dims your Logo Stroke.</span>
+              <span class="spot-tab-desc" data-i18n="spot.t3Desc">Fill opacity never dims your logo outline.</span>
             </button>
 
             <button type="button" class="spotlight-tab" data-spot="rules" style="--spot-accent: var(--mod-clearspace);">
               <div class="spot-tab-top">
-                <span class="spot-tab-title" data-i18n="spot.t4Title">Clearspace &amp; Dimensions Specs</span>
-                <span class="spot-tab-tag ltr-force">Rules Tab</span>
+                <span class="spot-tab-title" data-i18n="spot.t4Title">Clearspace &amp; Dimensions</span>
+                <span class="spot-tab-tag ltr-force">Rules</span>
               </div>
-              <span class="spot-tab-desc" data-i18n="spot.t4Desc">Generate 1X/2X/3X or physical safe zones, equal-offset W × H or Ratio callouts, and Min Size notes.</span>
+              <span class="spot-tab-desc" data-i18n="spot.t4Desc">1X safe zones, W × H / Ratio ticks, and Min Size.</span>
             </button>
           </div>
 
           <div class="spotlight-stage" id="spotlightStage">
             <div class="spot-stage-head">
               <div>
-                <h3 class="spot-stage-title" id="spotStageTitle">Structural Grid &amp; True Circle Engine</h3>
-                <p class="spot-stage-sub" id="spotStageSub">GridMe evaluates cubic Bezier segments with sagitta and tangent checks to isolate true construction circles and straight-edge axes.</p>
+                <h3 class="spot-stage-title" id="spotStageTitle">Structural Grid &amp; True Circles</h3>
+                <p class="spot-stage-sub" id="spotStageSub">Isolates construction circles and straight axes from selected vector paths.</p>
               </div>
               <span class="spot-code-pill ltr-force" id="spotCodePill">extractTrueCircles() · buildStructuralGridLines()</span>
             </div>
 
             <div class="spot-visual-box" id="spotVisualBox"></div>
-
             <div class="spot-controls-bar" id="spotControlsBar"></div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 4. BEFORE / AFTER LAYOUT COMPARISON SLIDER -->
+    <!-- 4. BEFORE / AFTER COMPARISON SLIDER -->
     <section class="section" id="compare">
       <div class="container">
         <div class="section-header">
-          <span class="section-eyebrow" data-i18n="cmp.eyebrow">Visual Output Comparison</span>
-          <h2 class="section-title" data-i18n="cmp.title">From Raw Vector Paths to Client-Ready Specs</h2>
-          <p class="section-sub" data-i18n="cmp.sub">
-            Drag the divider across the artboard to compare an unannotated Illustrator path with GridMe's complete non-destructive construction board.
-          </p>
+          <span class="section-eyebrow" data-i18n="cmp.eyebrow">Before / After</span>
+          <h2 class="section-title" data-i18n="cmp.title">Raw Paths to Construction Specs</h2>
         </div>
 
         <div class="compare-wrapper chamfer-box">
           <div class="compare-toolbar">
             <div class="compare-labels">
-              <span class="cmp-badge"><span class="cmp-dot-before"></span> <span data-i18n="cmp.beforeLabel">Before: Raw Path Selection</span></span>
-              <span class="cmp-badge"><span class="cmp-dot-after"></span> <span data-i18n="cmp.afterLabel">After: GridMe_Layer Output</span></span>
+              <span class="cmp-badge"><span class="cmp-dot-before"></span> <span data-i18n="cmp.beforeLabel">Raw Path</span></span>
+              <span class="cmp-badge"><span class="cmp-dot-after"></span> <span data-i18n="cmp.afterLabel">GridMe_Layer</span></span>
             </div>
             <span class="mono ltr-force" style="font-size: 11px; color: var(--muted);" id="cmpPercentReadout">SPLIT: 50%</span>
           </div>
 
           <div class="compare-stage ltr-force" id="compareStage">
-            <!-- BEFORE LAYER -->
             <div class="compare-layer compare-before">
-              <span class="compare-tag left" data-i18n="cmp.tagBefore">Raw Illustrator Artboard</span>
+              <span class="compare-tag left" data-i18n="cmp.tagBefore">Raw Artboard</span>
               <svg viewBox="0 0 900 430" xmlns="http://www.w3.org/2000/svg">
                 <rect width="900" height="430" fill="#ffffff" />
                 <rect x="190" y="55" width="520" height="320" fill="none" stroke="#d0d4dc" stroke-width="1" stroke-dasharray="4 4" />
                 <path d="M 555 110 L 420 110 C 350 110 295 165 295 235 C 295 305 350 360 420 360 L 555 360 L 555 228 L 478 228 L 478 278 L 420 278 C 396 278 377 259 377 235 C 377 211 396 192 420 192 L 555 192 Z" fill="#181a1c" />
-                <text x="202" y="75" fill="#8a8f98" font-family="JetBrains Mono, monospace" font-size="11">Artboard 1 · No construction layer</text>
               </svg>
             </div>
 
-            <!-- AFTER LAYER -->
             <div class="compare-layer compare-after" id="compareAfterLayer">
               <span class="compare-tag right" data-i18n="cmp.tagAfter">GridMe_Active_Artboard</span>
               <svg viewBox="0 0 900 430" xmlns="http://www.w3.org/2000/svg">
                 <rect width="900" height="430" fill="#181a1c" />
-                <!-- Structural Grid -->
                 <g stroke="#ffffff" stroke-opacity="0.32" stroke-width="0.8">
-                  <line x1="0" y1="110" x2="900" y2="110" />
-                  <line x1="0" y1="192" x2="900" y2="192" />
-                  <line x1="0" y1="228" x2="900" y2="228" />
-                  <line x1="0" y1="278" x2="900" y2="278" />
-                  <line x1="0" y1="360" x2="900" y2="360" />
-                  <line x1="295" y1="0" x2="295" y2="430" />
-                  <line x1="377" y1="0" x2="377" y2="430" />
-                  <line x1="420" y1="0" x2="420" y2="430" />
-                  <line x1="478" y1="0" x2="478" y2="430" />
-                  <line x1="555" y1="0" x2="555" y2="430" />
+                  <line x1="0" y1="110" x2="900" y2="110" /><line x1="0" y1="192" x2="900" y2="192" /><line x1="0" y1="228" x2="900" y2="228" /><line x1="0" y1="278" x2="900" y2="278" /><line x1="0" y1="360" x2="900" y2="360" />
+                  <line x1="295" y1="0" x2="295" y2="430" /><line x1="377" y1="0" x2="377" y2="430" /><line x1="420" y1="0" x2="420" y2="430" /><line x1="478" y1="0" x2="478" y2="430" /><line x1="555" y1="0" x2="555" y2="430" />
                 </g>
-                <!-- True Circles -->
-                <g fill="none" stroke="#ffb703" stroke-opacity="0.7" stroke-width="1">
-                  <circle cx="420" cy="235" r="125" />
-                  <circle cx="420" cy="235" r="43" />
-                </g>
-                <!-- Clearspace 1X -->
+                <g fill="none" stroke="#ffb703" stroke-opacity="0.7" stroke-width="1"><circle cx="420" cy="235" r="125" /><circle cx="420" cy="235" r="43" /></g>
                 <rect x="240" y="55" width="370" height="360" fill="none" stroke="#14b8a6" stroke-width="1.2" stroke-dasharray="6 4" />
                 <text x="248" y="72" fill="#14b8a6" font-family="JetBrains Mono, monospace" font-size="11">1X</text>
-                <!-- Dimensions -->
                 <g stroke="#f472b6" fill="#f472b6" font-family="JetBrains Mono, monospace" font-size="11">
-                  <line x1="295" y1="86" x2="555" y2="86" stroke-width="1" />
-                  <line x1="295" y1="81" x2="295" y2="91" stroke-width="1" />
-                  <line x1="555" y1="81" x2="555" y2="91" stroke-width="1" />
-                  <text x="425" y="79" text-anchor="middle" stroke="none">W: 260 px</text>
-                  <line x1="270" y1="110" x2="270" y2="360" stroke-width="1" />
-                  <line x1="265" y1="110" x2="275" y2="110" stroke-width="1" />
-                  <line x1="265" y1="360" x2="275" y2="360" stroke-width="1" />
-                  <text x="260" y="239" text-anchor="end" stroke="none">H: 250 px</text>
+                  <line x1="295" y1="86" x2="555" y2="86" stroke-width="1" /><text x="425" y="79" text-anchor="middle" stroke="none">W: 260 px</text>
+                  <line x1="270" y1="110" x2="270" y2="360" stroke-width="1" /><text x="260" y="239" text-anchor="end" stroke="none">H: 250 px</text>
                   <text x="295" y="388" stroke="none">Min Size: 24 px</text>
                 </g>
-                <!-- Logo Fill + Stroke -->
                 <path d="M 555 110 L 420 110 C 350 110 295 165 295 235 C 295 305 350 360 420 360 L 555 360 L 555 228 L 478 228 L 478 278 L 420 278 C 396 278 377 259 377 235 C 377 211 396 192 420 192 L 555 192 Z" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-width="1.6" />
-                <!-- Handles -->
                 <g stroke="#00d4ff" fill="#00d4ff">
-                  <line x1="355" y1="110" x2="485" y2="110" stroke-width="1.3" />
-                  <circle cx="355" cy="110" r="3.8" /><circle cx="485" cy="110" r="3.8" />
-                  <line x1="295" y1="168" x2="295" y2="302" stroke-width="1.3" />
-                  <circle cx="295" cy="168" r="3.8" /><circle cx="295" cy="302" r="3.8" />
-                  <line x1="355" y1="360" x2="485" y2="360" stroke-width="1.3" />
-                  <circle cx="355" cy="360" r="3.8" /><circle cx="485" cy="360" r="3.8" />
+                  <line x1="355" y1="110" x2="485" y2="110" stroke-width="1.3" /><circle cx="355" cy="110" r="3.8" /><circle cx="485" cy="110" r="3.8" />
+                  <line x1="295" y1="168" x2="295" y2="302" stroke-width="1.3" /><circle cx="295" cy="168" r="3.8" /><circle cx="295" cy="302" r="3.8" />
+                  <line x1="355" y1="360" x2="485" y2="360" stroke-width="1.3" /><circle cx="355" cy="360" r="3.8" /><circle cx="485" cy="360" r="3.8" />
                 </g>
-                <!-- Anchors -->
                 <g fill="#00ff79">
-                  <rect x="551" y="106" width="8" height="8" />
-                  <rect x="416" y="106" width="8" height="8" />
-                  <rect x="291" y="231" width="8" height="8" />
-                  <rect x="416" y="356" width="8" height="8" />
-                  <rect x="551" y="356" width="8" height="8" />
-                  <rect x="551" y="224" width="8" height="8" />
-                  <rect x="474" y="224" width="8" height="8" />
-                  <rect x="474" y="274" width="8" height="8" />
-                  <rect x="416" y="274" width="8" height="8" />
-                  <rect x="373" y="231" width="8" height="8" />
-                  <rect x="416" y="188" width="8" height="8" />
-                  <rect x="551" y="188" width="8" height="8" />
+                  <rect x="551" y="106" width="8" height="8" /><rect x="416" y="106" width="8" height="8" /><rect x="291" y="231" width="8" height="8" /><rect x="416" y="356" width="8" height="8" /><rect x="551" y="356" width="8" height="8" /><rect x="551" y="224" width="8" height="8" /><rect x="474" y="224" width="8" height="8" /><rect x="474" y="274" width="8" height="8" /><rect x="416" y="274" width="8" height="8" /><rect x="373" y="231" width="8" height="8" /><rect x="416" y="188" width="8" height="8" /><rect x="551" y="188" width="8" height="8" />
                 </g>
               </svg>
             </div>
 
             <div class="compare-divider" id="compareDivider">
               <div class="compare-handle">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <polyline points="8 6 2 12 8 18" />
-                  <polyline points="16 6 22 12 16 18" />
-                </svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="8 6 2 12 8 18" /><polyline points="16 6 22 12 16 18" /></svg>
               </div>
             </div>
           </div>
@@ -835,252 +715,98 @@
       </div>
     </section>
 
-    <!-- 5. REAL CAPABILITIES BENTO GRID -->
+    <!-- 5. KEY CAPABILITIES BENTO GRID -->
     <section class="section" id="features">
       <div class="container">
         <div class="section-header">
-          <span class="section-eyebrow" data-i18n="bento.eyebrow">Real Capabilities</span>
-          <h2 class="section-title" data-i18n="bento.title">Every Module Extracted From GridMe's Codebase</h2>
-          <p class="section-sub" data-i18n="bento.sub">
-            Eight color-coded architectural modules across three folder tabs—Elements, Appearance, and Rules—working in both RGB and CMYK Illustrator documents.
-          </p>
+          <span class="section-eyebrow" data-i18n="bento.eyebrow">Key Highlights</span>
+          <h2 class="section-title" data-i18n="bento.title">What GridMe Does Best</h2>
         </div>
 
         <div class="bento-grid">
-          <!-- Card 1: Anchor & Handle -->
           <article class="bento-card chamfer-box bento-6" style="--card-accent: var(--mod-anchor); --card-border: var(--mod-anchor-border);">
             <div>
               <div class="bento-head">
                 <div class="bento-title-wrap">
                   <div class="bento-icon-box"><img src="assets/icon_anchor.png" alt="Anchor" /></div>
-                  <h3 class="bento-title" data-i18n="bento.c1Title">Structural Anchors &amp; Bezier Handles</h3>
+                  <h3 class="bento-title" data-i18n="bento.c1Title">Generate → Regenerate &amp; Source Lock</h3>
                 </div>
-                <span class="bento-module-tag ltr-force">Elements · Linked</span>
+                <span class="bento-module-tag ltr-force">Selection Sync</span>
               </div>
-              <p class="bento-desc" style="margin-top: 12px;" data-i18n="bento.c1Desc">
-                Detects path extrema, open endpoints, corners, and curve transitions. Renders solid Circle or Square markers with proportional Anchor ↔ Handle size and line-stroke scaling.
+              <p class="bento-desc" style="margin-top: 10px;" data-i18n="bento.c1Desc">
+                Keeps your original source logo linked and selected after every run, preserving CompoundPath holes across RGB &amp; CMYK.
               </p>
-            </div>
-            <div class="bento-micro">
-              <div class="micro-chips ltr-force">
-                <span class="micro-chip active">Square / Circle</span>
-                <span class="micro-chip">Link Chain Lock</span>
-                <span class="micro-chip">Scrubbable Size</span>
-              </div>
             </div>
           </article>
 
-          <!-- Card 2: Grid & Circle -->
-          <article class="bento-card chamfer-box bento-6" style="--card-accent: var(--mod-grid); --card-border: var(--mod-grid-border);">
+          <article class="bento-card chamfer-box bento-6" style="--card-accent: var(--mod-handle); --card-border: var(--mod-handle-border);">
             <div>
               <div class="bento-head">
                 <div class="bento-title-wrap">
                   <div class="bento-icon-box"><img src="assets/icon_grid.png" alt="Grid" /></div>
-                  <h3 class="bento-title" data-i18n="bento.c2Title">Construction Grid &amp; True Circle Arcs</h3>
+                  <h3 class="bento-title" data-i18n="bento.c2Title">2D Multi-Row Board Packing</h3>
                 </div>
-                <span class="bento-module-tag ltr-force">Grid ↔ Circle</span>
+                <span class="bento-module-tag ltr-force">New Board</span>
               </div>
-              <p class="bento-desc" style="margin-top: 12px;" data-i18n="bento.c2Desc">
-                Clusters straight horizontal, vertical, and diagonal segments into Full-artboard or Custom Margin lines, while circumcircle math detects true circular arcs—each with optional Dash &amp; Gap.
+              <p class="bento-desc" style="margin-top: 10px;" data-i18n="bento.c2Desc">
+                Wraps multiple New Board variations into clean rows within Illustrator's pasteboard limits so generation never stalls.
               </p>
-            </div>
-            <div class="bento-micro">
-              <div class="micro-chips ltr-force">
-                <span class="micro-chip active">H / V / Diagonal</span>
-                <span class="micro-chip">Circumcircle Fit</span>
-                <span class="micro-chip">Full / Margin / Dashed</span>
-              </div>
             </div>
           </article>
 
-          <!-- Card 3: Logo & Background Appearance -->
-          <article class="bento-card chamfer-box bento-4" style="--card-accent: var(--mod-logo); --card-border: var(--mod-logo-border);">
+          <article class="bento-card chamfer-box bento-4" style="--card-accent: var(--mod-circle); --card-border: var(--mod-circle-border);">
             <div>
               <div class="bento-head">
                 <div class="bento-title-wrap">
-                  <div class="bento-icon-box"><img src="assets/icon_appearance.png" alt="Logo Appearance" /></div>
-                  <h3 class="bento-title" data-i18n="bento.c3Title">Split Logo &amp; Background</h3>
+                  <div class="bento-icon-box"><img src="assets/icon_circle.png" alt="Circle" /></div>
+                  <h3 class="bento-title" data-i18n="bento.c3Title">Geometry &amp; True Arcs</h3>
                 </div>
-                <span class="bento-module-tag ltr-force">Appearance</span>
               </div>
-              <p class="bento-desc" style="margin-top: 12px;" data-i18n="bento.c3Desc">
-                Separates Logo_Fill (0–100% opacity or None) from Logo_Stroke, and converts artboard padding across px, pt, mm, cm, and in automatically.
+              <p class="bento-desc" style="margin-top: 10px;" data-i18n="bento.c3Desc">
+                Extracts H/V/diagonal grid lines, circumcircle arcs, Bezier handles, and structural anchors.
               </p>
-            </div>
-            <div class="bento-micro">
-              <div class="micro-chips ltr-force">
-                <span class="micro-chip active">px · pt · mm · cm · in</span>
-                <span class="micro-chip">RGB &amp; CMYK</span>
-              </div>
             </div>
           </article>
 
-          <!-- Card 4: Clearspace & Dimensions -->
           <article class="bento-card chamfer-box bento-4" style="--card-accent: var(--mod-clearspace); --card-border: var(--mod-clearspace-border);">
             <div>
               <div class="bento-head">
                 <div class="bento-title-wrap">
-                  <div class="bento-icon-box">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                      <rect x="4" y="4" width="16" height="16" stroke-dasharray="3 2" />
-                      <rect x="8" y="8" width="8" height="8" />
-                    </svg>
-                  </div>
-                  <h3 class="bento-title" data-i18n="bento.c4Title">Clearspace &amp; Dimensions</h3>
+                  <div class="bento-icon-box"><img src="assets/icon_appearance.png" alt="Rules" /></div>
+                  <h3 class="bento-title" data-i18n="bento.c4Title">Rules &amp; Split Layers</h3>
                 </div>
-                <span class="bento-module-tag ltr-force">Rules Tab</span>
               </div>
-              <p class="bento-desc" style="margin-top: 12px;" data-i18n="bento.c4Desc">
-                Generates proportional X-unit or fixed-unit safe zones, W × H or Ratio callouts at equal top/side offsets, plus Min Size specification text.
+              <p class="bento-desc" style="margin-top: 10px;" data-i18n="bento.c4Desc">
+                1X clearspace, W × H / Ratio dimensions, and separate Logo_Fill &amp; Logo_Stroke groups.
               </p>
-            </div>
-            <div class="bento-micro">
-              <div class="micro-chips ltr-force">
-                <span class="micro-chip active">1X / 2X / Custom</span>
-                <span class="micro-chip">W × H / Ratio</span>
-              </div>
             </div>
           </article>
 
-          <!-- Card 5: Visual Presets & Multi-Board -->
           <article class="bento-card chamfer-box bento-4" style="--card-accent: var(--mod-bg); --card-border: var(--mod-bg-border);">
             <div>
               <div class="bento-head">
                 <div class="bento-title-wrap">
-                  <div class="bento-icon-box">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                      <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
-                    </svg>
-                  </div>
-                  <h3 class="bento-title" data-i18n="bento.c5Title">Visual Presets &amp; New Board</h3>
+                  <div class="bento-icon-box"><img src="assets/icon_handle.png" alt="Sync" /></div>
+                  <h3 class="bento-title" data-i18n="bento.c5Title">Auto Locale (EN / FR / AR)</h3>
                 </div>
-                <span class="bento-module-tag ltr-force">Workflow</span>
               </div>
-              <p class="bento-desc" style="margin-top: 12px;" data-i18n="bento.c5Desc">
-                2-column draggable preset cards with SVG thumbnails, inline rename, HSV + recent colors popover, and New Board archival without overwriting drafts.
+              <p class="bento-desc" style="margin-top: 10px;" data-i18n="bento.c5Desc">
+                Syncs automatically with Adobe Illustrator's UI language with instant manual switching.
               </p>
-            </div>
-            <div class="bento-micro">
-              <div class="micro-chips ltr-force">
-                <span class="micro-chip active">Drag Reorder</span>
-                <span class="micro-chip">Generate / New Board</span>
-              </div>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- 6. HOW IT WORKS (WORKFLOW) -->
-    <section class="section" id="workflow">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow" data-i18n="wf.eyebrow">Illustrator Workflow</span>
-          <h2 class="section-title" data-i18n="wf.title">Four Steps Inside Adobe Illustrator</h2>
-          <p class="section-sub" data-i18n="wf.sub">
-            GridMe keeps your original logo artwork untouched and builds every construction group inside a dedicated GridMe_Layer.
-          </p>
-        </div>
-
-        <div class="workflow-grid">
-          <div class="workflow-step chamfer-box">
-            <div class="step-num-row ltr-force">
-              <span class="step-num">01</span>
-              <span class="step-cmd">Selection / Layer</span>
-            </div>
-            <div class="step-visual">
-              <svg viewBox="0 0 180 90" width="100%" height="100%">
-                <rect x="28" y="14" width="124" height="62" fill="none" stroke="#3d7eff" stroke-width="1" stroke-dasharray="3 2" />
-                <rect x="25" y="11" width="6" height="6" fill="#3d7eff" />
-                <rect x="149" y="11" width="6" height="6" fill="#3d7eff" />
-                <rect x="25" y="73" width="6" height="6" fill="#3d7eff" />
-                <rect x="149" y="73" width="6" height="6" fill="#3d7eff" />
-                <path d="M 114 22 L 84 22 C 68 22 56 33 56 45 C 56 57 68 68 84 68 L 114 68 L 114 44 L 96 44 L 96 54 L 84 54 C 78 54 74 50 74 45 C 74 40 78 36 84 36 L 114 36 Z" fill="#f2f4f7" />
-              </svg>
-            </div>
-            <h3 class="step-title" data-i18n="wf.s1Title">Select Your Vector Mark</h3>
-            <p class="step-desc" data-i18n="wf.s1Desc">Select paths, groups, or compound paths—or let GridMe automatically collect visible unlocked paths outside GridMe_Layer.</p>
-          </div>
-
-          <div class="workflow-step chamfer-box">
-            <div class="step-num-row ltr-force">
-              <span class="step-num">02</span>
-              <span class="step-cmd">Elements · Rules</span>
-            </div>
-            <div class="step-visual">
-              <svg viewBox="0 0 180 90" width="100%" height="100%">
-                <rect x="18" y="14" width="144" height="26" fill="#181a1c" stroke="#0e7a46" />
-                <circle cx="32" cy="27" r="4" fill="#00ff79" />
-                <line x1="46" y1="27" x2="108" y2="27" stroke="#8a8f98" stroke-width="2" />
-                <rect x="122" y="21" width="28" height="12" fill="none" stroke="#00ff79" />
-                <rect x="137" y="23" width="11" height="8" fill="#00ff79" />
-                <rect x="18" y="48" width="144" height="26" fill="#181a1c" stroke="#0b6e87" />
-                <circle cx="32" cy="61" r="4" fill="#00d4ff" />
-                <line x1="46" y1="61" x2="108" y2="61" stroke="#8a8f98" stroke-width="2" />
-                <rect x="122" y="55" width="28" height="12" fill="none" stroke="#00d4ff" />
-                <rect x="137" y="57" width="11" height="8" fill="#00d4ff" />
-              </svg>
-            </div>
-            <h3 class="step-title" data-i18n="wf.s2Title">Tune Modules &amp; Presets</h3>
-            <p class="step-desc" data-i18n="wf.s2Desc">Toggle Anchor, Handle, Grid, Circle, Logo, Background, Clearspace, and Dimensions—or pick a saved preset card.</p>
-          </div>
-
-          <div class="workflow-step chamfer-box">
-            <div class="step-num-row ltr-force">
-              <span class="step-num">03</span>
-              <span class="step-cmd">generateLogoGrid()</span>
-            </div>
-            <div class="step-visual">
-              <svg viewBox="0 0 180 90" width="100%" height="100%">
-                <line x1="10" y1="24" x2="170" y2="24" stroke="#ffffff" stroke-opacity="0.3" />
-                <line x1="10" y1="66" x2="170" y2="66" stroke="#ffffff" stroke-opacity="0.3" />
-                <line x1="56" y1="5" x2="56" y2="85" stroke="#ffffff" stroke-opacity="0.3" />
-                <line x1="114" y1="5" x2="114" y2="85" stroke="#ffffff" stroke-opacity="0.3" />
-                <circle cx="84" cy="45" r="22" fill="none" stroke="#ffb703" stroke-opacity="0.8" />
-                <path d="M 114 24 L 84 24 C 68 24 56 34 56 45 C 56 56 68 66 84 66 L 114 66" fill="none" stroke="#ffffff" stroke-width="1.3" />
-                <rect x="81" y="21" width="6" height="6" fill="#00ff79" />
-                <rect x="53" y="42" width="6" height="6" fill="#00ff79" />
-                <rect x="81" y="63" width="6" height="6" fill="#00ff79" />
-              </svg>
-            </div>
-            <h3 class="step-title" data-i18n="wf.s3Title">Click Generate</h3>
-            <p class="step-desc" data-i18n="wf.s3Desc">GridMe creates GridMe_Active_Artboard offset safely to the right, builds all grouped sublayers, and fits the artboard to view.</p>
-          </div>
-
-          <div class="workflow-step chamfer-box">
-            <div class="step-num-row ltr-force">
-              <span class="step-num">04</span>
-              <span class="step-cmd">New Board / Clear</span>
-            </div>
-            <div class="step-visual">
-              <svg viewBox="0 0 180 90" width="100%" height="100%">
-                <rect x="16" y="18" width="64" height="54" fill="#181a1c" stroke="#3a3d42" />
-                <rect x="96" y="18" width="68" height="54" fill="#181a1c" stroke="#00d4ff" />
-                <text x="22" y="30" fill="#8a8f98" font-family="JetBrains Mono, monospace" font-size="7">Board_01</text>
-                <text x="102" y="30" fill="#00d4ff" font-family="JetBrains Mono, monospace" font-size="7">Active_Board</text>
-                <circle cx="48" cy="48" r="14" fill="none" stroke="#ffb703" stroke-opacity="0.7" />
-                <circle cx="130" cy="48" r="14" fill="none" stroke="#00ff79" stroke-opacity="0.85" />
-              </svg>
-            </div>
-            <h3 class="step-title" data-i18n="wf.s4Title">Iterate With New Board</h3>
-            <p class="step-desc" data-i18n="wf.s4Desc">Re-click Generate to update in place, use New Board to archive and compare variations side-by-side, or Trash to clear.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 7. INSTALLATION & COMPATIBILITY -->
+    <!-- 6. QUICK INSTALLATION -->
     <section class="section" id="install">
       <div class="container">
         <div class="section-header">
-          <span class="section-eyebrow" data-i18n="inst.eyebrow">Installation &amp; Compatibility</span>
-          <h2 class="section-title" data-i18n="inst.title">Install the GridMe CEP Extension</h2>
-          <p class="section-sub" data-i18n="inst.sub">
-            Download the ZIP bundle below (includes the complete GridMe/ folder and INSTALL.md), copy it into your Adobe CEP extensions directory, and open from Window &gt; Extensions.
-          </p>
+          <span class="section-eyebrow" data-i18n="inst.eyebrow">Installation</span>
+          <h2 class="section-title" data-i18n="inst.title">Quick Setup (Windows &amp; macOS)</h2>
         </div>
 
-        <!-- DIRECT ZIP DOWNLOAD BANNER -->
         <div class="zip-download-banner chamfer-box">
           <div class="zip-banner-info">
             <div class="zip-banner-title">
@@ -1089,7 +815,7 @@
               <span class="oss-pill ltr-force" data-i18n="inst.zipOss">Free &amp; Open Source</span>
             </div>
             <div class="zip-banner-sub" data-i18n="inst.zipSub">
-              Direct archive containing the full CEP extension folder, source scripts, and Windows/macOS INSTALL.md guide. Refresh anytime via scripts/build-zip.py.
+              Includes the full GridMe extension folder and INSTALL.md. Refresh anytime via scripts/build-zip.py.
             </div>
           </div>
           <a href="downloads/GridMe-Illustrator-CEP.zip" download="GridMe-Illustrator-CEP.zip" class="btn-primary chamfer-sm hero-btn-lg" data-zip-link data-i18n="inst.zipBtn">
@@ -1104,34 +830,24 @@
               <button type="button" class="os-tab" data-os="macos">macOS</button>
             </div>
 
-            <!-- WINDOWS PANEL -->
             <div class="os-panel active" id="osPanel_windows">
               <div class="install-steps-list">
                 <div class="install-step-item">
-                  <div class="install-step-head" data-i18n="inst.win1Head">1. Copy the GridMe folder to Adobe CEP Extensions</div>
-                  <div class="install-step-text" data-i18n="inst.win1Text">Place the entire GridMe directory (containing CSXS/manifest.xml) into the system or user CEP folder:</div>
-                  <div class="code-copy-box ltr-force">
-                    <code>C:\Program Files (x86)\Common Files\Adobe\CEP\extensions\GridMe</code>
-                    <button type="button" class="copy-btn" data-copy="C:\Program Files (x86)\Common Files\Adobe\CEP\extensions\GridMe">Copy</button>
-                  </div>
+                  <div class="install-step-head" data-i18n="inst.win1Head">1. Copy GridMe/ into CEP Extensions</div>
                   <div class="code-copy-box ltr-force">
                     <code>%APPDATA%\Adobe\CEP\extensions\GridMe</code>
                     <button type="button" class="copy-btn" data-copy="%APPDATA%\Adobe\CEP\extensions\GridMe">Copy</button>
                   </div>
                 </div>
-
                 <div class="install-step-item">
-                  <div class="install-step-head" data-i18n="inst.win2Head">2. Enable PlayerDebugMode (for unsigned local installs)</div>
-                  <div class="install-step-text" data-i18n="inst.win2Text">If the panel does not appear or fails to load, enable CEP debug mode in Windows Registry for CSXS.9 through CSXS.12:</div>
+                  <div class="install-step-head" data-i18n="inst.win2Head">2. Enable PlayerDebugMode (if hidden)</div>
                   <div class="code-copy-box ltr-force">
                     <code>reg add HKEY_CURRENT_USER\Software\Adobe\CSXS.11 /v PlayerDebugMode /t REG_SZ /d 1 /f</code>
                     <button type="button" class="copy-btn" data-copy="reg add HKEY_CURRENT_USER\Software\Adobe\CSXS.11 /v PlayerDebugMode /t REG_SZ /d 1 /f">Copy</button>
                   </div>
                 </div>
-
                 <div class="install-step-item">
-                  <div class="install-step-head" data-i18n="inst.win3Head">3. Restart Illustrator &amp; Open GridMe</div>
-                  <div class="install-step-text" data-i18n="inst.win3Text">Launch Adobe Illustrator and open the panel via:</div>
+                  <div class="install-step-head" data-i18n="inst.win3Head">3. Open in Illustrator</div>
                   <div class="code-copy-box ltr-force">
                     <code>Window &gt; Extensions (legacy) &gt; GridMe V1.0</code>
                     <button type="button" class="copy-btn" data-copy="Window > Extensions (legacy) > GridMe V1.0">Copy</button>
@@ -1140,34 +856,24 @@
               </div>
             </div>
 
-            <!-- MACOS PANEL -->
             <div class="os-panel" id="osPanel_macos">
               <div class="install-steps-list">
                 <div class="install-step-item">
-                  <div class="install-step-head" data-i18n="inst.mac1Head">1. Copy the GridMe folder to Adobe CEP Extensions</div>
-                  <div class="install-step-text" data-i18n="inst.mac1Text">Place the GridMe folder inside your system-wide or user Library CEP directory:</div>
-                  <div class="code-copy-box ltr-force">
-                    <code>/Library/Application Support/Adobe/CEP/extensions/GridMe</code>
-                    <button type="button" class="copy-btn" data-copy="/Library/Application Support/Adobe/CEP/extensions/GridMe">Copy</button>
-                  </div>
+                  <div class="install-step-head" data-i18n="inst.mac1Head">1. Copy GridMe/ into CEP Extensions</div>
                   <div class="code-copy-box ltr-force">
                     <code>~/Library/Application Support/Adobe/CEP/extensions/GridMe</code>
                     <button type="button" class="copy-btn" data-copy="~/Library/Application Support/Adobe/CEP/extensions/GridMe">Copy</button>
                   </div>
                 </div>
-
                 <div class="install-step-item">
-                  <div class="install-step-head" data-i18n="inst.mac2Head">2. Enable PlayerDebugMode in Terminal</div>
-                  <div class="install-step-text" data-i18n="inst.mac2Text">Authorize unsigned CEP extensions for CSXS 9–12, then log out/back in or restart cfprefsd:</div>
+                  <div class="install-step-head" data-i18n="inst.mac2Head">2. Enable PlayerDebugMode</div>
                   <div class="code-copy-box ltr-force">
                     <code>defaults write com.adobe.CSXS.11 PlayerDebugMode 1</code>
                     <button type="button" class="copy-btn" data-copy="defaults write com.adobe.CSXS.11 PlayerDebugMode 1">Copy</button>
                   </div>
                 </div>
-
                 <div class="install-step-item">
-                  <div class="install-step-head" data-i18n="inst.mac3Head">3. Restart Illustrator &amp; Open GridMe</div>
-                  <div class="install-step-text" data-i18n="inst.mac3Text">On Apple Silicon Macs, ensure Illustrator or CEP menu matches; open via:</div>
+                  <div class="install-step-head" data-i18n="inst.mac3Head">3. Open in Illustrator</div>
                   <div class="code-copy-box ltr-force">
                     <code>Window &gt; Extensions (legacy) &gt; GridMe V1.0</code>
                     <button type="button" class="copy-btn" data-copy="Window > Extensions (legacy) > GridMe V1.0">Copy</button>
@@ -1177,210 +883,89 @@
             </div>
           </div>
 
-          <!-- BUNDLE STRUCTURE & MANIFEST SPECS -->
           <aside class="bundle-tree-card chamfer-box">
-            <div>
-              <h3 style="font-size: 15.5px; font-weight: 600; margin-bottom: 6px;" data-i18n="inst.treeTitle">Extension Bundle Structure</h3>
-              <p style="font-size: 12.5px; color: var(--muted);" data-i18n="inst.treeSub">Verified directory layout from the GridMe CEP folder:</p>
-            </div>
-            <pre class="tree-pre ltr-force"><span class="hi">GridMe/</span>
-├── <span class="hi">CSXS/manifest.xml</span>
-├── index.html
-├── assets/
-│   ├── logo.png
-│   ├── icon_anchor.png
-│   ├── icon_handle.png
-│   ├── icon_grid.png
-│   ├── icon_circle.png
-│   └── icon_appearance.png
-├── css/style.css
-├── js/
-│   ├── CSInterface.js
-│   └── main.js
-└── <span class="hi">jsx/hostscript.jsx</span></pre>
-
+            <h3 style="font-size: 15px; font-weight: 600;" data-i18n="inst.treeTitle">Extension Specs</h3>
             <div class="compat-table ltr-force">
-              <div class="compat-row"><span>Bundle ID</span><span>com.salahaid.gridme</span></div>
-              <div class="compat-row"><span>Panel ID</span><span>com.salahaid.gridme.panel</span></div>
+              <div class="compat-row"><span>Bundle ID</span><span>com.smrezag.gridme</span></div>
               <div class="compat-row"><span>Host App</span><span>ILST [19.0, 99.9]</span></div>
-              <div class="compat-row"><span>CEP Runtime</span><span>CSXS 9.0 (--enable-nodejs)</span></div>
-              <div class="compat-row"><span>Menu Title</span><span>GridMe V1.0</span></div>
-              <div class="compat-row"><span>Panel Size</span><span>320 × 760 px</span></div>
+              <div class="compat-row"><span>Runtime</span><span>CSXS 9.0+</span></div>
+              <div class="compat-row"><span>Languages</span><span>EN / FR / AR (Auto)</span></div>
+              <div class="compat-row"><span>Menu</span><span>GridMe V1.0</span></div>
             </div>
           </aside>
         </div>
       </div>
     </section>
 
-    <!-- 7.5 OPEN SOURCE & COMMUNITY SUPPORT -->
+    <!-- 7. OPEN SOURCE & COMMUNITY SUPPORT -->
     <section class="section" id="open-source">
       <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow" data-i18n="oss.eyebrow">Open Source &amp; Community</span>
-          <h2 class="section-title" data-i18n="oss.title">100% Free, Inspectable &amp; Open Source</h2>
-          <p class="section-sub" data-i18n="oss.sub">
-            GridMe ships as unencrypted, readable source files for Adobe Illustrator—no subscriptions, no telemetry, and no locked pro tiers.
-          </p>
-        </div>
-
         <div class="community-grid">
-          <!-- Open Source Card -->
           <article class="oss-card chamfer-box">
             <div>
-              <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 14px;">
-                <span class="oss-pill ltr-force" data-i18n="oss.cardBadge">Open Source Extension</span>
-                <span class="mono" style="font-size: 11px; color: var(--muted);">index.html · main.js · hostscript.jsx</span>
-              </div>
-              <h3 style="font-size: 20px; font-weight: 600; margin-bottom: 10px;" data-i18n="oss.cardTitle">Built Openly for Brand &amp; Logo Designers</h3>
-              <p style="font-size: 14px; color: var(--muted); line-height: 1.65;" data-i18n="oss.cardDesc">
-                Every geometry calculation—from circumcircle arc detection to Clearspace 1X ratios—lives in plain ExtendScript and browser JS. Inspect, customize, or package your own presets directly from the source folder.
+              <span class="oss-pill ltr-force" style="margin-bottom: 12px;" data-i18n="oss.cardBadge">100% Free &amp; Open Source</span>
+              <h3 style="font-size: 20px; font-weight: 600; margin-bottom: 8px;" data-i18n="oss.cardTitle">Open Code for Designers</h3>
+              <p style="font-size: 13.5px; color: var(--muted); line-height: 1.6;" data-i18n="oss.cardDesc">
+                Zero paywalls, zero tracking, and readable ExtendScript &amp; CEP source included in every download.
               </p>
             </div>
-
-            <div class="oss-pillars">
-              <div class="oss-pillar-item">
-                <strong data-i18n="oss.p1Title">Zero Paywalls</strong>
-                <span data-i18n="oss.p1Desc">All 8 modules unlocked out of the box</span>
-              </div>
-              <div class="oss-pillar-item">
-                <strong data-i18n="oss.p2Title">Inspectable Code</strong>
-                <span data-i18n="oss.p2Desc">Plain ES3 ExtendScript &amp; CEP UI</span>
-              </div>
-              <div class="oss-pillar-item">
-                <strong data-i18n="oss.p3Title">Offline Ready</strong>
-                <span data-i18n="oss.p3Desc">Runs locally inside Illustrator</span>
-              </div>
-            </div>
-
             <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
-              <a href="https://github.com/mrezag/gridme" target="_blank" rel="noopener noreferrer" class="btn-secondary chamfer-sm" data-repo-link data-i18n="oss.repoBtn">View GitHub Repository</a>
-              <a href="downloads/GridMe-Illustrator-CEP.zip" download="GridMe-Illustrator-CEP.zip" class="btn-primary chamfer-sm" data-zip-link data-i18n="oss.zipBtn">Download Source ZIP</a>
+              <a href="https://github.com/S-mrezag/gridme-by-mrezag" target="_blank" rel="noopener noreferrer" class="btn-secondary chamfer-sm" data-repo-link data-i18n="oss.repoBtn">GitHub Repository</a>
+              <a href="downloads/GridMe-Illustrator-CEP.zip" download="GridMe-Illustrator-CEP.zip" class="btn-primary chamfer-sm" data-zip-link data-i18n="oss.zipBtn">Download ZIP</a>
             </div>
           </article>
 
-          <!-- Community Support Card -->
           <aside class="community-support-card chamfer-box">
             <div>
-              <div class="community-kicker" style="margin-bottom: 12px;">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
-                </svg>
+              <div class="community-kicker" style="margin-bottom: 10px;">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
                 <span data-i18n="comm.kicker">Community Support</span>
               </div>
-              <h3 style="font-size: 20px; font-weight: 600; margin-bottom: 10px;" data-i18n="comm.title">Help Grow GridMe With the Design Community</h3>
-              <p style="font-size: 14px; color: var(--text-soft); line-height: 1.65;" data-i18n="comm.desc">
-                GridMe is built for designers and shared freely with the community. If it speeds up your logo grid presentations, the best way to support the project is by starring the GitHub repo, sharing it with fellow designers, or suggesting new presets and improvements.
+              <h3 style="font-size: 20px; font-weight: 600; margin-bottom: 8px;" data-i18n="comm.title">Star, Share &amp; Suggest Ideas</h3>
+              <p style="font-size: 13.5px; color: var(--text-soft); line-height: 1.6;" data-i18n="comm.desc">
+                Help grow GridMe by starring the GitHub repo, sharing it with designers, or reporting bugs and feature ideas.
               </p>
             </div>
-
-            <div class="community-list">
-              <div class="community-list-item">
-                <span class="community-list-dot"></span>
-                <span data-i18n="comm.item1">Star the GitHub repository to help other designers discover it</span>
-              </div>
-              <div class="community-list-item">
-                <span class="community-list-dot"></span>
-                <span data-i18n="comm.item2">Share GridMe with brand designers, studios, and students</span>
-              </div>
-              <div class="community-list-item">
-                <span class="community-list-dot"></span>
-                <span data-i18n="comm.item3">Report bugs, compatibility notes, or feature ideas on GitHub</span>
-              </div>
-            </div>
-
             <div class="community-actions">
-              <a href="https://github.com/mrezag/gridme" target="_blank" rel="noopener noreferrer" class="github-star-btn chamfer-sm" data-repo-link>
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
-                </svg>
+              <a href="https://github.com/S-mrezag/gridme-by-mrezag" target="_blank" rel="noopener noreferrer" class="github-star-btn chamfer-sm" data-repo-link>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
                 <span data-i18n="comm.starBtn">Star on GitHub</span>
               </a>
-              <a href="https://github.com/mrezag/gridme/issues" target="_blank" rel="noopener noreferrer" class="btn-secondary chamfer-sm" data-issues-link data-i18n="comm.feedbackBtn">Share Feedback &amp; Ideas</a>
+              <a href="https://www.instagram.com/smrezag?hvrq=enQzcGJqNm9tb2Jy&utm_source=qr" target="_blank" rel="noopener noreferrer" class="social-pill-btn ig-btn chamfer-sm" data-instagram-link aria-label="Instagram" title="Instagram">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                <span>Instagram</span>
+              </a>
+              <a href="https://github.com/S-mrezag/gridme-by-mrezag" target="_blank" rel="noopener noreferrer" class="btn-secondary chamfer-sm" data-issues-link data-i18n="comm.feedbackBtn">Feedback &amp; Ideas</a>
             </div>
           </aside>
         </div>
       </div>
     </section>
 
-    <!-- 8. FAQ & FOOTER -->
+    <!-- 8. CONCISE FAQ -->
     <section class="section" id="faq">
       <div class="container">
         <div class="section-header">
-          <span class="section-eyebrow" data-i18n="faq.eyebrow">Documentation &amp; FAQ</span>
-          <h2 class="section-title" data-i18n="faq.title">Frequently Asked Questions</h2>
+          <span class="section-eyebrow" data-i18n="faq.eyebrow">FAQ</span>
+          <h2 class="section-title" data-i18n="faq.title">Key Questions</h2>
         </div>
 
         <div class="faq-list">
           <div class="faq-item chamfer-sm is-open">
-            <button type="button" class="faq-q">
-              <span data-i18n="faq.q1">Which Adobe Illustrator versions are supported?</span>
-              <span class="faq-plus">+</span>
-            </button>
-            <div class="faq-a">
-              <div class="faq-a-inner" data-i18n="faq.a1">
-                Per CSXS/manifest.xml, GridMe targets Adobe Illustrator host range [19.0, 99.9] (Illustrator CC 2015 through modern Illustrator CC 2024–2026+) running on CSXS 9.0+.
-              </div>
-            </div>
+            <button type="button" class="faq-q"><span data-i18n="faq.q1">Which Illustrator versions are supported?</span><span class="faq-plus">+</span></button>
+            <div class="faq-a"><div class="faq-a-inner" data-i18n="faq.a1">Adobe Illustrator CC 2015 through 2026+ ([19.0, 99.9]) on Windows and macOS, in RGB or CMYK documents.</div></div>
           </div>
-
           <div class="faq-item chamfer-sm">
-            <button type="button" class="faq-q">
-              <span data-i18n="faq.q2">Does GridMe modify or overwrite my original logo artwork?</span>
-              <span class="faq-plus">+</span>
-            </button>
-            <div class="faq-a">
-              <div class="faq-a-inner" data-i18n="faq.a2">
-                No. hostscript.jsx duplicates your selected paths onto a new artboard (GridMe_Active_Artboard) offset past existing artboards and places all construction layers inside GridMe_Layer. Clicking Trash clears only GridMe_Layer and GridMe artboards.
-              </div>
-            </div>
+            <button type="button" class="faq-q"><span data-i18n="faq.q2">Does it affect my original artwork?</span><span class="faq-plus">+</span></button>
+            <div class="faq-a"><div class="faq-a-inner" data-i18n="faq.a2">No—GridMe builds inside GridMe_Layer and keeps your processed source logo selected for quick Regenerate tweaks.</div></div>
           </div>
-
           <div class="faq-item chamfer-sm">
-            <button type="button" class="faq-q">
-              <span data-i18n="faq.q3">How do Generate and New Board differ?</span>
-              <span class="faq-plus">+</span>
-            </button>
-            <div class="faq-a">
-              <div class="faq-a-inner" data-i18n="faq.a3">
-                Generate updates GridMe_Active_Draft and GridMe_Active_Artboard in place so you can rapidly refine strokes and colors. New Board archives the current draft as GridMe_Board_&lt;timestamp&gt; and appends a fresh board beside it.
-              </div>
-            </div>
+            <button type="button" class="faq-q"><span data-i18n="faq.q3">What happens when I create many boards?</span><span class="faq-plus">+</span></button>
+            <div class="faq-a"><div class="faq-a-inner" data-i18n="faq.a3">New Board wraps boards into clean 2D rows inside Illustrator's pasteboard limits so generation never stalls at the right edge.</div></div>
           </div>
-
           <div class="faq-item chamfer-sm">
-            <button type="button" class="faq-q">
-              <span data-i18n="faq.q4">Does GridMe work in both RGB and CMYK Illustrator documents?</span>
-              <span class="faq-plus">+</span>
-            </button>
-            <div class="faq-a">
-              <div class="faq-a-inner" data-i18n="faq.a4">
-                Yes. makeDocColor() automatically checks doc.documentColorSpace and converts your picked hex/RGB colors to CMYK percentages when working in print CMYK documents.
-              </div>
-            </div>
-          </div>
-
-          <div class="faq-item chamfer-sm">
-            <button type="button" class="faq-q">
-              <span data-i18n="faq.q5">Why isn't GridMe appearing under Window &gt; Extensions?</span>
-              <span class="faq-plus">+</span>
-            </button>
-            <div class="faq-a">
-              <div class="faq-a-inner" data-i18n="faq.a5">
-                Ensure the folder inside extensions/ contains CSXS/manifest.xml directly at GridMe/CSXS/manifest.xml (not nested twice), and enable PlayerDebugMode = 1 for your Illustrator CSXS version (CSXS.9–CSXS.12) before restarting Illustrator.
-              </div>
-            </div>
-          </div>
-
-          <div class="faq-item chamfer-sm">
-            <button type="button" class="faq-q">
-              <span data-i18n="faq.q6">Is GridMe really free and open source?</span>
-              <span class="faq-plus">+</span>
-            </button>
-            <div class="faq-a">
-              <div class="faq-a-inner" data-i18n="faq.a6">
-                Yes—GridMe Free is 100% free and open source with all 8 modules unlocked, no account required, and readable ExtendScript/CEP source included in the ZIP download. You can support the project by starring the GitHub repository, sharing it with other designers, or submitting feedback.
-              </div>
-            </div>
+            <button type="button" class="faq-q"><span data-i18n="faq.q4">Is GridMe free and open source?</span><span class="faq-plus">+</span></button>
+            <div class="faq-a"><div class="faq-a-inner" data-i18n="faq.a4">Yes, 100% free and open source with all modules unlocked and English, French, and Arabic support.</div></div>
           </div>
         </div>
       </div>
@@ -1391,12 +976,19 @@
     <div class="container footer-inner">
       <div class="footer-meta">
         <img src="assets/logo.png" alt="GRIDME" style="height: 16px; width: auto;" />
-        <span class="ltr-force">© 2026 mrezag · GridMe Free &amp; Open Source · v1.0.0 (com.salahaid.gridme)</span>
+        <span class="ltr-force">© 2026 S-mrezag · GridMe Free &amp; Open Source · v1.0.0 (com.smrezag.gridme)</span>
       </div>
       <div class="footer-links">
         <a href="downloads/GridMe-Illustrator-CEP.zip" download="GridMe-Illustrator-CEP.zip" data-zip-link data-i18n="nav.download">Download ZIP</a>
-        <a href="https://github.com/mrezag/gridme/issues" target="_blank" rel="noopener noreferrer" data-issues-link data-i18n="comm.footerFeedback">Feedback &amp; Ideas</a>
-        <a href="https://github.com/mrezag/gridme" target="_blank" rel="noopener noreferrer" class="footer-github-link chamfer-sm" data-repo-link data-i18n="comm.starBtn">Star on GitHub</a>
+        <a href="https://github.com/S-mrezag/gridme-by-mrezag" target="_blank" rel="noopener noreferrer" data-issues-link data-i18n="comm.feedbackBtn">Feedback &amp; Ideas</a>
+        <a href="https://github.com/S-mrezag/gridme-by-mrezag" target="_blank" rel="noopener noreferrer" class="footer-social-link chamfer-sm" data-repo-link aria-label="GitHub" title="GitHub">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+          <span>GitHub</span>
+        </a>
+        <a href="https://www.instagram.com/smrezag?hvrq=enQzcGJqNm9tb2Jy&utm_source=qr" target="_blank" rel="noopener noreferrer" class="footer-social-link ig chamfer-sm" data-instagram-link aria-label="Instagram" title="Instagram">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          <span>Instagram</span>
+        </a>
       </div>
     </div>
   </footer>
@@ -1432,15 +1024,15 @@
         </div>
         <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close">✕</button>
       </div>
-      <h3 id="modalTitle" style="font-size: 19px; font-weight: 600;" data-i18n="modal.title">GridMe Free CEP Extension Package</h3>
+      <h3 id="modalTitle" style="font-size: 19px; font-weight: 600;" data-i18n="modal.title">GridMe CEP Package</h3>
       <p style="font-size: 13.5px; color: var(--muted); line-height: 1.6;" data-i18n="modal.desc">
-        Package the sibling GridMe/ directory directly into your Adobe CEP extensions folder. No external installer or cloud sign-in required.
+        Includes GridMe/ extension files and INSTALL.md for Windows &amp; macOS.
       </p>
       <div class="modal-checklist ltr-force">
+        <div><span>Bundle ID</span><span>com.smrezag.gridme</span></div>
         <div><span>Archive</span><span>GridMe-Illustrator-CEP.zip</span></div>
-        <div><span>Includes</span><span>GridMe/ + INSTALL.md</span></div>
         <div><span>License</span><span>100% Free &amp; Open Source</span></div>
-        <div><span>Illustrator Support</span><span>CC 2015 – 2026+ [19.0, 99.9]</span></div>
+        <div><span>Host</span><span>Illustrator [19.0, 99.9]</span></div>
       </div>
       <div style="display: flex; gap: 10px; justify-content: flex-end; flex-wrap: wrap;">
         <button type="button" class="btn-secondary chamfer-sm" id="modalCloseSecondary" data-i18n="modal.close">Close</button>

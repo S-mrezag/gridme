@@ -133,9 +133,102 @@
     }
   };
 
+  var SIM_I18N = {
+    en: {
+      generate: "Generate",
+      regenerate: "Regenerate",
+      newBoard: "New Board",
+      "tab.elements": "Elements",
+      "tab.appearance": "Appearance",
+      "tab.rules": "Rules",
+      "mod.anchor": "Anchor",
+      "mod.handle": "Handle",
+      "mod.grid": "Grid",
+      "mod.circle": "Circle",
+      "mod.logo": "Logo",
+      "mod.background": "Background",
+      "mod.clearspace": "Clearspace",
+      "mod.dimensions": "Dimensions",
+      "lbl.shape": "Shape",
+      "lbl.color": "Color",
+      "lbl.size": "Size",
+      "lbl.line": "Line",
+      "lbl.stroke": "Stroke",
+      "lbl.margin": "Margin",
+      "lbl.full": "Full",
+      "lbl.dashed": "Dashed",
+      "lbl.unit": "Unit",
+      "lbl.ratio": "Ratio",
+      "lbl.label": "Label",
+      "lbl.show": "Show",
+      "lbl.offset": "Offset"
+    },
+    fr: {
+      generate: "Générer",
+      regenerate: "Régénérer",
+      newBoard: "Nouveau plan",
+      "tab.elements": "Éléments",
+      "tab.appearance": "Apparence",
+      "tab.rules": "Règles",
+      "mod.anchor": "Ancrage",
+      "mod.handle": "Poignée",
+      "mod.grid": "Grille",
+      "mod.circle": "Cercle",
+      "mod.logo": "Logo",
+      "mod.background": "Arrière-plan",
+      "mod.clearspace": "Zone sûre",
+      "mod.dimensions": "Dimensions",
+      "lbl.shape": "Forme",
+      "lbl.color": "Couleur",
+      "lbl.size": "Taille",
+      "lbl.line": "Ligne",
+      "lbl.stroke": "Contour",
+      "lbl.margin": "Marge",
+      "lbl.full": "Plein",
+      "lbl.dashed": "Tirets",
+      "lbl.unit": "Unité",
+      "lbl.ratio": "Ratio",
+      "lbl.label": "Libellé",
+      "lbl.show": "Afficher",
+      "lbl.offset": "Décalage"
+    },
+    ar: {
+      generate: "توليد",
+      regenerate: "إعادة توليد",
+      newBoard: "لوح جديد",
+      "tab.elements": "العناصر",
+      "tab.appearance": "المظهر",
+      "tab.rules": "القواعد",
+      "mod.anchor": "نقاط الارتكاز",
+      "mod.handle": "المقابض",
+      "mod.grid": "الشبكة",
+      "mod.circle": "الدوائر",
+      "mod.logo": "الشعار",
+      "mod.background": "الخلفية",
+      "mod.clearspace": "مساحة الأمان",
+      "mod.dimensions": "الأبعاد",
+      "lbl.shape": "الشكل",
+      "lbl.color": "اللون",
+      "lbl.size": "الحجم",
+      "lbl.line": "الخط",
+      "lbl.stroke": "الحد",
+      "lbl.margin": "الهامش",
+      "lbl.full": "كامل",
+      "lbl.dashed": "متقطع",
+      "lbl.unit": "الوحدة",
+      "lbl.ratio": "النسبة",
+      "lbl.label": "التسمية",
+      "lbl.show": "إظهار",
+      "lbl.offset": "الإزاحة"
+    }
+  };
+
   var state = {
     selectedPreset: "Preset 01",
     sampleKey: "gmark",
+    panelLang: "en",
+    hasGenerated: false,
+    showGridMap: false,
     showOverlay: true,
     linkedAH: true,
     sizeRatio: 6 / 7,
@@ -169,6 +262,8 @@
   };
 
   var el = {
+    btnLang: document.getElementById("simBtnLang"),
+    langBadge: document.getElementById("simLangBadge"),
     btnInfo: document.getElementById("simBtnInfo"),
     infoDrawer: document.getElementById("simInfoDrawer"),
     btnReset: document.getElementById("simBtnReset"),
@@ -238,12 +333,17 @@
     btnToggleEye: document.getElementById("simBtnToggleEye"),
     miniSvg: document.getElementById("cepMiniSvg"),
     btnGenerate: document.getElementById("simBtnGenerate"),
+    generateLabel: document.getElementById("simGenerateLabel"),
     btnNewBoard: document.getElementById("simBtnNewBoard"),
+    newBoardLabel: document.getElementById("simNewBoardLabel"),
 
     artboardFrame: document.getElementById("simArtboardFrame"),
     artboardTag: document.getElementById("simArtboardTag"),
     mainArtboardSvg: document.getElementById("mainArtboardSvg"),
     boardBar: document.getElementById("simBoardBar"),
+    boardGridMap: document.getElementById("simBoardGridMap"),
+    boardGridCount: document.getElementById("simBoardGridCount"),
+    boardGridCells: document.getElementById("simBoardGridCells"),
     layerTree: document.getElementById("simLayerTree"),
     canvasMetrics: document.getElementById("simCanvasMetrics"),
 
@@ -737,19 +837,40 @@
 
     // Layer Tree & Metrics Bar
     var chips = [
-      { label: "Background", on: cfg.enBgStyle && cfg.artboardBgEnable, col: "#3d7eff" },
-      { label: "Logo_Fill", on: cfg.enLogoStyle && cfg.logoFillEnable, col: "#ff4d6d" },
-      { label: "Logo_Stroke", on: true, col: "#ff4d6d" },
-      { label: "Grid", on: cfg.enGrids, col: "#a855f7" },
-      { label: "Circle", on: cfg.enCircle && sample.circles.length > 0, col: "#ffb703" },
-      { label: "Clearspace", on: cfg.enClearspace, col: "#14b8a6" },
-      { label: "Dimensions", on: cfg.enDimensions, col: "#f472b6" },
-      { label: "Handles", on: cfg.enHandle && sample.handles.length > 0, col: "#00d4ff" },
-      { label: "Anchors", on: cfg.enAnchor, col: "#00ff79" }
+      { key: "bgStyle", label: "Background", on: cfg.enBgStyle && cfg.artboardBgEnable, col: "#3d7eff" },
+      { key: "logoFill", label: "Logo_Fill", on: cfg.enLogoStyle && cfg.logoFillEnable, col: "#ff4d6d" },
+      { key: "logoStyle", label: "Logo_Stroke", on: cfg.enLogoStyle, col: "#ff4d6d" },
+      { key: "grid", label: "Grid", on: cfg.enGrids, col: "#a855f7" },
+      { key: "circle", label: "Circle", on: cfg.enCircle && sample.circles.length > 0, col: "#ffb703" },
+      { key: "clearspace", label: "Clearspace", on: cfg.enClearspace, col: "#14b8a6" },
+      { key: "dimensions", label: "Dimensions", on: cfg.enDimensions, col: "#f472b6" },
+      { key: "handle", label: "Handles", on: cfg.enHandle && sample.handles.length > 0, col: "#00d4ff" },
+      { key: "anchor", label: "Anchors", on: cfg.enAnchor, col: "#00ff79" }
     ];
     el.layerTree.innerHTML = '<span style="color: var(--muted); margin-right: 4px;">GridMe_Layer &gt;</span>' + chips.map(function (c) {
-      return '<span class="layer-chip' + (c.on ? " on" : "") + '" style="--lc-color:' + c.col + '">' + c.label + '</span>';
+      return '<span class="layer-chip' + (c.on ? " on" : "") + '" data-chip-mod="' + c.key + '" title="Click to toggle" style="--lc-color:' + c.col + '">' + c.label + '</span>';
     }).join("");
+
+    el.layerTree.querySelectorAll(".layer-chip[data-chip-mod]").forEach(function (chipEl) {
+      chipEl.addEventListener("click", function () {
+        var mod = chipEl.getAttribute("data-chip-mod");
+        if (mod === "bgStyle") state.enBgStyle = !state.enBgStyle;
+        else if (mod === "logoFill") {
+          if (!state.enLogoStyle) state.enLogoStyle = true;
+          state.fills.logoFill = !state.fills.logoFill;
+        }
+        else if (mod === "logoStyle") state.enLogoStyle = !state.enLogoStyle;
+        else if (mod === "grid") state.enGrids = !state.enGrids;
+        else if (mod === "circle") state.enCircle = !state.enCircle;
+        else if (mod === "clearspace") state.enClearspace = !state.enClearspace;
+        else if (mod === "dimensions") state.enDimensions = !state.enDimensions;
+        else if (mod === "handle") state.enHandle = !state.enHandle;
+        else if (mod === "anchor") state.enAnchor = !state.enAnchor;
+        syncBoxes();
+        syncSwatches();
+        renderAll();
+      });
+    });
 
     var axesCount = sample.hAxes.length + sample.vAxes.length + sample.diagonals.length;
     el.canvasMetrics.innerHTML =
@@ -762,6 +883,7 @@
     var cfg = getConfig();
     renderMiniPreview(cfg);
     renderMainArtboard(cfg);
+    if (state.showGridMap) renderBoardGridMap();
   }
 
   // Accordion & Switches
@@ -830,6 +952,19 @@
       window.addEventListener("mousemove", onMove);
       window.addEventListener("mouseup", onUp);
     });
+
+    inp.addEventListener("touchstart", function (e) {
+      if (!e.touches[0]) return;
+      startX = e.touches[0].clientX;
+      startVal = parseFloat(inp.value) || min;
+    }, { passive: true });
+    inp.addEventListener("touchmove", function (e) {
+      if (!e.touches[0]) return;
+      var dx = e.touches[0].clientX - startX;
+      if (Math.abs(dx) > 6) {
+        setVal(startVal + Math.round(dx / 10) * step);
+      }
+    }, { passive: true });
   });
 
   // Segmented controls
@@ -998,6 +1133,62 @@
     else if (e.key === "Escape") closePresetInput();
   });
 
+  // Panel Language Sync (EN / FR / AR)
+  function syncPanelI18n() {
+    var dict = SIM_I18N[state.panelLang] || SIM_I18N.en;
+    if (el.langBadge) el.langBadge.textContent = state.panelLang.toUpperCase();
+    document.querySelectorAll("[data-sim-i18n]").forEach(function (node) {
+      var k = node.getAttribute("data-sim-i18n");
+      if (dict[k]) node.textContent = dict[k];
+    });
+    if (el.generateLabel) {
+      el.generateLabel.textContent = state.hasGenerated ? dict.regenerate : dict.generate;
+    }
+    if (el.newBoardLabel) {
+      el.newBoardLabel.textContent = dict.newBoard;
+    }
+  }
+
+  window.onWebsiteLangSync = function (lang) {
+    if (SIM_I18N[lang]) {
+      state.panelLang = lang;
+      syncPanelI18n();
+    }
+  };
+
+  if (el.btnLang) {
+    el.btnLang.addEventListener("click", function () {
+      var order = ["en", "fr", "ar"];
+      var idx = order.indexOf(state.panelLang);
+      state.panelLang = order[(idx + 1) % order.length];
+      syncPanelI18n();
+    });
+  }
+
+  // Info Social Links (safe obfuscated email launch)
+  var siteCfg = window.GRIDME_CONFIG || {};
+  function openExt(url) {
+    if (url) window.open(url, "_blank", "noopener,noreferrer");
+  }
+  document.querySelectorAll(".sim-soc-web").forEach(function (btn) {
+    btn.addEventListener("click", function () { openExt(siteCfg.WEBSITE_URL); });
+  });
+  document.querySelectorAll(".sim-soc-gh").forEach(function (btn) {
+    btn.addEventListener("click", function () { openExt(siteCfg.REPO_URL); });
+  });
+  document.querySelectorAll(".sim-soc-ig").forEach(function (btn) {
+    btn.addEventListener("click", function () { openExt(siteCfg.INSTAGRAM_URL); });
+  });
+  document.querySelectorAll(".sim-soc-em").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var u = [109, 114, 97, 122, 97, 103, 46, 106, 111, 98];
+      var d = [103, 109, 97, 105, 108, 46, 99, 111, 109];
+      var toStr = function (arr) { return arr.map(function (c) { return String.fromCharCode(c); }).join(""); };
+      var proto = String.fromCharCode(109, 97, 105, 108, 116, 111, 58);
+      window.location.href = proto + toStr(u) + String.fromCharCode(64) + toStr(d);
+    });
+  });
+
   // Info & Reset
   el.btnInfo.addEventListener("click", function () { el.infoDrawer.classList.toggle("is-open"); });
   el.btnReset.addEventListener("click", function () {
@@ -1005,17 +1196,98 @@
     refreshPresets("Preset 01");
   });
 
-  // Generate / New Board / Clear
-  function renderBoardPills() {
-    var html = '<button type="button" class="board-pill' + (state.viewingBoard === "active" ? " active" : "") + '" data-board="active">GridMe_Active_Artboard</button>';
-    state.archivedBoards.forEach(function (b) {
-      html += '<button type="button" class="board-pill' + (state.viewingBoard === b.id ? " active" : "") + '" data-board="' + b.id + '">' + b.id + '</button>';
+  // 2D Multi-Board Row-Wrapped View + Pills
+  function setGridMapView(open) {
+    state.showGridMap = !!open;
+    if (el.artboardFrame) el.artboardFrame.classList.toggle("is-hidden", state.showGridMap);
+    if (el.boardGridMap) el.boardGridMap.classList.toggle("is-open", state.showGridMap);
+    if (state.showGridMap) renderBoardGridMap();
+  }
+
+  function buildBoardThumbSvg(cfg) {
+    var sample = SAMPLES[state.sampleKey] || SAMPLES.gmark;
+    var bg = (cfg.enBgStyle && cfg.artboardBgEnable) ? cfg.artboardBgColor : "#121417";
+    var gStroke = cfg.gridStrokeColor || "#FFFFFF";
+    var cStroke = cfg.circleStrokeColor || "#FFFFFF";
+    var lOut = cfg.enLogoStyle ? (cfg.logoOutlineColor || "#FFFFFF") : "#8a8f98";
+    var aCol = cfg.anchorColor || "#00FFB0";
+    var s = ['<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg">'];
+    s.push('<rect width="640" height="400" fill="' + bg + '"/>');
+    if (cfg.enGrids) {
+      sample.hAxes.forEach(function (y) {
+        s.push('<line x1="0" y1="' + y + '" x2="640" y2="' + y + '" stroke="' + gStroke + '" stroke-opacity="0.45" stroke-width="2"/>');
+      });
+      sample.vAxes.forEach(function (x) {
+        s.push('<line x1="' + x + '" y1="0" x2="' + x + '" y2="400" stroke="' + gStroke + '" stroke-opacity="0.45" stroke-width="2"/>');
+      });
+    }
+    if (cfg.enCircle) {
+      sample.circles.forEach(function (c) {
+        s.push('<circle cx="' + c.cx + '" cy="' + c.cy + '" r="' + c.r + '" fill="none" stroke="' + cStroke + '" stroke-opacity="0.7" stroke-width="2"/>');
+      });
+    }
+    if (cfg.enLogoStyle && cfg.logoFillEnable) {
+      sample.paths.forEach(function (d) {
+        s.push('<path d="' + d + '" fill="' + cfg.logoFillColor + '" fill-opacity="' + ((cfg.logoFillOpacity || 20) / 100) + '"/>');
+      });
+    }
+    sample.paths.forEach(function (d) {
+      s.push('<path d="' + d + '" fill="none" stroke="' + lOut + '" stroke-width="3"/>');
     });
+    if (cfg.enAnchor) {
+      sample.anchors.forEach(function (p) {
+        s.push('<rect x="' + (p[0] - 5) + '" y="' + (p[1] - 5) + '" width="10" height="10" fill="' + aCol + '"/>');
+      });
+    }
+    s.push('</svg>');
+    return s.join("");
+  }
+
+  function renderBoardGridMap() {
+    if (!el.boardGridCells) return;
+    var items = [{ id: "active", name: "Active_Board", cfg: getConfig() }].concat(
+      state.archivedBoards.map(function (b) { return { id: b.id, name: b.id, cfg: b.cfg }; })
+    );
+    if (el.boardGridCount) {
+      el.boardGridCount.textContent = "1 Active + " + state.archivedBoards.length + " Saved";
+    }
+    el.boardGridCells.innerHTML = items.map(function (item, idx) {
+      var col = (idx % 4) + 1;
+      var row = Math.floor(idx / 4) + 1;
+      var isSel = state.viewingBoard === item.id;
+      return '<button type="button" class="bgm-cell' + (isSel ? " active" : "") + '" data-grid-board="' + item.id + '">' +
+        buildBoardThumbSvg(item.cfg) +
+        '<div class="bgm-label"><span>' + item.name + '</span><span>R' + row + '·C' + col + '</span></div>' +
+        '</button>';
+    }).join("");
+
+    el.boardGridCells.querySelectorAll(".bgm-cell").forEach(function (cell) {
+      cell.addEventListener("click", function () {
+        var id = cell.getAttribute("data-grid-board");
+        state.viewingBoard = id;
+        if (id !== "active") {
+          var found = state.archivedBoards.find(function (b) { return b.id === id; });
+          if (found) applyConfig(found.cfg);
+        }
+        setGridMapView(false);
+        renderBoardPills();
+      });
+    });
+  }
+
+  function renderBoardPills() {
+    var html = '<button type="button" class="board-pill' + (!state.showGridMap && state.viewingBoard === "active" ? " active" : "") + '" data-board="active">Active_Board</button>';
+    state.archivedBoards.forEach(function (b) {
+      html += '<button type="button" class="board-pill' + (!state.showGridMap && state.viewingBoard === b.id ? " active" : "") + '" data-board="' + b.id + '">' + b.id + '</button>';
+    });
+    html += '<button type="button" class="board-pill' + (state.showGridMap ? " active" : "") + '" id="simBtn2DGrid">2D Grid' + (state.archivedBoards.length ? ' (' + (state.archivedBoards.length + 1) + ')' : '') + '</button>';
     el.boardBar.innerHTML = html;
-    el.boardBar.querySelectorAll(".board-pill").forEach(function (p) {
+
+    el.boardBar.querySelectorAll(".board-pill[data-board]").forEach(function (p) {
       p.addEventListener("click", function () {
         var id = p.getAttribute("data-board");
         state.viewingBoard = id;
+        setGridMapView(false);
         if (id !== "active") {
           var found = state.archivedBoards.find(function (b) { return b.id === id; });
           if (found) applyConfig(found.cfg);
@@ -1023,31 +1295,72 @@
         renderBoardPills();
       });
     });
+
+    var btn2D = document.getElementById("simBtn2DGrid");
+    if (btn2D) {
+      btn2D.addEventListener("click", function () {
+        setGridMapView(!state.showGridMap);
+        renderBoardPills();
+      });
+    }
   }
 
+  var simWorkbench = document.getElementById("simWorkbench");
+  function setMobileSimView(view) {
+    if (!simWorkbench) return;
+    simWorkbench.setAttribute("data-mobile-view", view);
+    document.querySelectorAll(".sim-mobile-tab").forEach(function (t) {
+      t.classList.toggle("active", t.getAttribute("data-sim-view") === view);
+    });
+  }
+
+  document.querySelectorAll(".sim-mobile-tab").forEach(function (tab) {
+    tab.addEventListener("click", function () {
+      setMobileSimView(tab.getAttribute("data-sim-view"));
+    });
+  });
+
   el.btnGenerate.addEventListener("click", function () {
+    state.hasGenerated = true;
+    state.showOverlay = true;
+    if (el.btnToggleEye) el.btnToggleEye.classList.remove("is-off");
     state.viewingBoard = "active";
+    setGridMapView(false);
+    syncPanelI18n();
     renderBoardPills();
     el.artboardFrame.style.boxShadow = "0 0 0 1px #00ff79, 0 24px 60px rgba(0,255,121,0.18)";
     setTimeout(function () { el.artboardFrame.style.boxShadow = ""; }, 420);
     renderAll();
+    if (window.innerWidth <= 768) setMobileSimView("canvas");
   });
 
   el.btnNewBoard.addEventListener("click", function () {
     var idx = state.archivedBoards.length + 1;
-    var id = "GridMe_Board_0" + idx;
+    var pad = idx < 10 ? "0" + idx : String(idx);
+    var id = "Board_" + pad;
     state.archivedBoards.push({ id: id, cfg: getConfig() });
+    state.hasGenerated = true;
     state.viewingBoard = "active";
+    syncPanelI18n();
     renderBoardPills();
+    if (state.archivedBoards.length === 1 && !state.showGridMap) {
+      renderBoardGridMap();
+    } else if (state.showGridMap) {
+      renderBoardGridMap();
+    }
     el.artboardFrame.style.boxShadow = "0 0 0 1px #00d4ff, 0 24px 60px rgba(0,212,255,0.2)";
     setTimeout(function () { el.artboardFrame.style.boxShadow = ""; }, 420);
+    if (window.innerWidth <= 768) setMobileSimView("canvas");
   });
 
   el.btnClearLayer.addEventListener("click", function () {
     state.archivedBoards = [];
     state.viewingBoard = "active";
+    state.hasGenerated = false;
     state.showOverlay = false;
+    setGridMapView(false);
     el.btnToggleEye.classList.add("is-off");
+    syncPanelI18n();
     renderBoardPills();
     renderAll();
     setTimeout(function () {
@@ -1158,4 +1471,6 @@
 
   applyConfig(PRESET_01);
   refreshPresets("Preset 01");
+  renderBoardPills();
+  syncPanelI18n();
 })();

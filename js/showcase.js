@@ -33,31 +33,73 @@
 
   var SPOT_META = {
     geometry: {
-      title: "Structural Grid & True Circle Engine",
-      sub: "GridMe evaluates cubic Bezier segments with sagitta and tangent orthogonality checks to isolate true construction circles and straight-edge axes.",
+      en: {
+        title: "Structural Grid & True Circle Engine",
+        sub: "Isolates true construction circles and straight axes directly from Bezier geometry."
+      },
+      fr: {
+        title: "Moteur Grille & Cercles Vrais",
+        sub: "Isole les vrais cercles de construction et axes droits depuis les courbes de Bézier."
+      },
+      ar: {
+        title: "محرك الشبكة والدوائر الحقيقية",
+        sub: "يستخرج الدوائر الهندسية الحقيقية ومحاور الانحناء بدقة من مسارات بيزييه."
+      },
       code: "extractTrueCircles() · buildStructuralGridLines()"
     },
     links: {
-      title: "Proportional Ratio Links & Number Scrubbing",
-      sub: "Lock Anchor Size with Handle Size & Line Stroke using the link chain bridge, or scrub any numeric stepper horizontally.",
+      en: {
+        title: "Proportional Ratio Links & Scrubbing",
+        sub: "Lock Anchor Size with Handle Size & Line Stroke, or scrub numeric steppers."
+      },
+      fr: {
+        title: "Liens de Ratio & Glissement Numérique",
+        sub: "Verrouillez la taille d'ancrage avec les poignées ou ajustez par glissement horizontal."
+      },
+      ar: {
+        title: "روابط النسب والسحب الرقمي",
+        sub: "ربط حجم نقاط الارتكاز مع المقابض والخطوط أو تعديل القيم بالسحب الأفقي."
+      },
       code: "syncProportionalLink() · captureAnchorHandleRatios()"
     },
     layers: {
-      title: "Separate Logo_Fill & Logo_Stroke Sublayers",
-      sub: "GridMe duplicates logo paths into Logo_Fill and Logo_Stroke subgroups so adjusting Fill opacity (0–100%) never dims the Logo Stroke.",
+      en: {
+        title: "Logo_Fill & Logo_Stroke Sublayers",
+        sub: "Separates fill and stroke paths so Fill opacity never dims the outline."
+      },
+      fr: {
+        title: "Sous-calques Logo_Fill & Logo_Stroke",
+        sub: "Sépare fond et contour afin que l'opacité du fond n'affecte jamais le contour."
+      },
+      ar: {
+        title: "فصل طبقات Logo_Fill و Logo_Stroke",
+        sub: "فصل التعبئة عن الحد كي لا تؤثر شفافية التعبئة على وضوح الخطوط."
+      },
       code: "Logo/Logo_Fill · Logo/Logo_Stroke"
     },
     rules: {
-      title: "Clearspace Safe Zones & Dimension Callouts",
-      sub: "Generate 1X/2X/3X or unit-based Clearspace boxes alongside equal-offset W × H or Ratio dimension ticks and Min Size notes.",
+      en: {
+        title: "Clearspace & Dimension Callouts",
+        sub: "Generates 1X/2X safe zones with W × H or Ratio dimensions and Min Size."
+      },
+      fr: {
+        title: "Zone Sûre & Cotes de Dimensions",
+        sub: "Génère des zones sûres 1X/2X avec cotes L × H ou Ratio et taille minimale."
+      },
+      ar: {
+        title: "منطقة الأمان وخطوط الأبعاد",
+        sub: "توليد منطقة أمان بنسبة 1X/2X مع قياسات العرض والارتفاع والحد الأدنى."
+      },
       code: "Clearspace · Dimensions · Min Size"
     }
   };
 
   function renderSpot() {
-    var meta = SPOT_META[spotState.tab];
-    spotStageTitle.textContent = meta.title;
-    spotStageSub.textContent = meta.sub;
+    var meta = SPOT_META[spotState.tab] || SPOT_META.geometry;
+    var lang = window.GridMeSiteLang || document.documentElement.getAttribute("data-lang") || "en";
+    var copy = meta[lang] || meta.en;
+    spotStageTitle.textContent = copy.title;
+    spotStageSub.textContent = copy.sub;
     spotCodePill.textContent = meta.code;
 
     if (spotState.tab === "geometry") {
@@ -220,6 +262,12 @@
     });
   });
 
+  document.querySelectorAll(".lang-btn").forEach(function (b) {
+    b.addEventListener("click", function () {
+      setTimeout(renderSpot, 0);
+    });
+  });
+
   renderSpot();
 
   /* ------------------------------------------------------------------------
@@ -324,6 +372,11 @@
       a.setAttribute("href", cfg.ISSUES_URL);
     });
   }
+  if (cfg.INSTAGRAM_URL) {
+    document.querySelectorAll("[data-instagram-link]").forEach(function (a) {
+      a.setAttribute("href", cfg.INSTAGRAM_URL);
+    });
+  }
   if (cfg.ZIP_URL) {
     document.querySelectorAll("[data-zip-link]").forEach(function (a) {
       a.setAttribute("href", cfg.ZIP_URL);
@@ -335,10 +388,8 @@
   var openModal = function () { if (downloadModal) downloadModal.classList.add("is-open"); };
   var closeModal = function () { if (downloadModal) downloadModal.classList.remove("is-open"); };
 
-  ["navDownloadBtn", "heroDownloadBtn"].forEach(function (id) {
-    var b = document.getElementById(id);
-    if (b) b.addEventListener("click", openModal);
-  });
+  var heroDownloadBtn = document.getElementById("heroDownloadBtn");
+  if (heroDownloadBtn) heroDownloadBtn.addEventListener("click", openModal);
   ["closeModalBtn", "modalCloseSecondary", "modalGoInstall"].forEach(function (id) {
     var b = document.getElementById(id);
     if (b) b.addEventListener("click", closeModal);
@@ -352,13 +403,28 @@
   var mobileMenuBtn = document.getElementById("mobileMenuBtn");
   var navLinks = document.getElementById("navLinks");
   if (mobileMenuBtn && navLinks) {
-    mobileMenuBtn.addEventListener("click", function () {
-      navLinks.classList.toggle("is-open");
+    mobileMenuBtn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      var open = navLinks.classList.toggle("is-open");
+      mobileMenuBtn.setAttribute("aria-expanded", open ? "true" : "false");
     });
     navLinks.querySelectorAll("a").forEach(function (a) {
       a.addEventListener("click", function () {
         navLinks.classList.remove("is-open");
+        mobileMenuBtn.setAttribute("aria-expanded", "false");
       });
+    });
+    document.addEventListener("click", function (e) {
+      if (navLinks.classList.contains("is-open") && !navLinks.contains(e.target) && !mobileMenuBtn.contains(e.target)) {
+        navLinks.classList.remove("is-open");
+        mobileMenuBtn.setAttribute("aria-expanded", "false");
+      }
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && navLinks.classList.contains("is-open")) {
+        navLinks.classList.remove("is-open");
+        mobileMenuBtn.setAttribute("aria-expanded", "false");
+      }
     });
   }
 })();
